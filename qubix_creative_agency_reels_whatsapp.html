@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<html lang="ky" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QUBIX Creative Agency — Reels Продакшн, Оферта жана WhatsApp Кол Коюу | Бишкек</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #0B101B;
+      --bg-slate: #111827;
+      --bg-card: #161F30;
+      --amber-main: #F59E0B;
+      --amber-warm: #D97706;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-deep);
+      color: #F8FAFC;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(ellipse 85% 50% at 12% -5%, rgba(59, 130, 246, 0.20) 0%, transparent 60%),
+        radial-gradient(ellipse 70% 45% at 88% 10%, rgba(245, 158, 11, 0.16) 0%, transparent 55%),
+        radial-gradient(ellipse 75% 55% at 50% 48%, rgba(28, 39, 64, 0.65) 0%, transparent 70%),
+        radial-gradient(ellipse 80% 50% at 85% 92%, rgba(217, 119, 6, 0.14) 0%, transparent 60%),
+        linear-gradient(180deg, #0B101B 0%, #111827 50%, #0D1422 100%);
+    }
+
+    .studio-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .amber-text {
+      background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #D97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .silver-text {
+      background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 45%, #94A3B8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass-card {
+      background: linear-gradient(155deg, rgba(22, 31, 48, 0.84) 0%, rgba(15, 22, 36, 0.92) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow:
+        0 20px 50px -15px rgba(3, 7, 18, 0.7),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(460px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(245, 158, 11, 0.09), transparent 45%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .glass-card:hover::before {
+      opacity: 1;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(245, 158, 11, 0.38);
+      box-shadow:
+        0 26px 60px -15px rgba(3, 7, 18, 0.85),
+        0 0 28px rgba(245, 158, 11, 0.12),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .slash-beam {
+      background: linear-gradient(45deg, transparent 0%, rgba(59, 130, 246, 0.3) 35%, rgba(255, 255, 255, 0.95) 50%, rgba(245, 158, 11, 0.65) 56%, transparent 100%);
+      filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.75));
+    }
+
+    /* 100% Сырдуу баалар */
+    .secret-price-mask {
+      filter: blur(12px);
+      opacity: 0.28;
+      user-select: none;
+      pointer-events: none;
+      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .secret-price-mask.unlocked {
+      filter: blur(0px);
+      opacity: 1;
+      user-select: auto;
+      pointer-events: auto;
+    }
+
+    .secret-sticker {
+      background: linear-gradient(135deg, #2563EB 0%, #7C3AED 55%, #D97706 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.45), inset 0 0 12px rgba(255, 255, 255, 0.25);
+      transform: rotate(-2.5deg);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .secret-sticker:hover {
+      transform: rotate(0deg) scale(1.04);
+      box-shadow: 0 14px 36px rgba(245, 158, 11, 0.45);
+    }
+
+    .qubix-input {
+      background: rgba(11, 16, 27, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #F8FAFC;
+      transition: all 0.2s ease;
+    }
+
+    .qubix-input:focus {
+      outline: none;
+      border-color: #F59E0B;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18);
+    }
+
+    .tilt-stage {
+      perspective: 1100px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out;
+    }
+
+    /* Юридикалык документ скроллбары */
+    .legal-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .legal-scroll::-webkit-scrollbar-track {
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: 8px;
+    }
+    .legal-scroll::-webkit-scrollbar-thumb {
+      background: rgba(245, 158, 11, 0.45);
+      border-radius: 8px;
+    }
+
+    /* Электрондук кол коюу холсту */
+    #signature-canvas {
+      touch-action: none;
+      cursor: crosshair;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    /* Print стилдери (PDF сертификат үчүн) */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #signed-certificate-box, #signed-certificate-box * {
+        visibility: visible;
+      }
+      #signed-certificate-box {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 2px solid #0f172a !important;
+        box-shadow: none !important;
+        padding: 32px !important;
+      }
+      #signed-certificate-box .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="studio-grid antialiased selection:bg-amber-500/30 selection:text-white">
+
+  <!-- HEADER / НАВИГАЦИЯ -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#0B101B]/85 backdrop-blur-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-18 sm:h-20 flex items-center justify-between gap-2">
+
+      <!-- QUBIX CREATIVE AGENCY SVG Логотип -->
+      <a href="#" class="flex items-center group focus:outline-none sfx-hover sfx-click" aria-label="QUBIX Creative Agency">
+        <svg class="h-9 sm:h-11 w-auto transition-transform duration-300 group-hover:scale-[1.03]" viewBox="0 0 320 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="metalGrad" x1="10" y1="20" x2="300" y2="65" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#94A3B8"/>
+              <stop offset="30%" stop-color="#E2E8F0"/>
+              <stop offset="52%" stop-color="#FFFFFF"/>
+              <stop offset="78%" stop-color="#CBD5E1"/>
+              <stop offset="100%" stop-color="#F8FAFC"/>
+            </linearGradient>
+            <linearGradient id="slashBeam" x1="88" y1="84" x2="235" y2="8" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+              <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+              <stop offset="52%" stop-color="#F59E0B" stop-opacity="1"/>
+              <stop offset="65%" stop-color="#3B82F6" stop-opacity="0.95"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="glowFlare" x="140" y="12" width="60" height="60" filterUnits="userSpaceOnUse">
+              <feGaussianBlur stdDeviation="5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <text x="12" y="54" fill="url(#metalGrad)" font-family="'Montserrat', sans-serif" font-weight="900" font-size="48" letter-spacing="3">QUBIX</text>
+          <text x="74" y="73" fill="#CBD5E1" font-family="'Inter', sans-serif" font-weight="600" font-size="9.5" letter-spacing="4.6">CREATIVE AGENCY</text>
+          <line x1="86" y1="85" x2="236" y2="7" stroke="url(#slashBeam)" stroke-width="2.3" stroke-linecap="round"/>
+          <circle cx="177" cy="37" r="3.2" fill="#FFFFFF" filter="url(#glowFlare)"/>
+        </svg>
+      </a>
+
+      <!-- Десктоп навигация -->
+      <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#services" class="hover:text-amber-400 transition-colors sfx-hover sfx-click" data-i18n="nav_services">Кызматтар</a>
+        <a href="#rules-quiz" class="hover:text-amber-400 transition-colors sfx-hover sfx-click" data-i18n="nav_filter">Иштөө эрежеси</a>
+        <a href="#tariffs" class="hover:text-amber-400 transition-colors sfx-hover sfx-click" data-i18n="nav_tariffs">Тарифтер</a>
+        <a href="#calculator" class="hover:text-amber-400 transition-colors sfx-hover sfx-click" data-i18n="nav_calc">Калькулятор</a>
+        <a href="#legal-contract" class="hover:text-amber-400 transition-colors sfx-hover sfx-click flex items-center gap-1.5" data-i18n="nav_legal">
+          <span>Келишим / Оферта</span>
+          <span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">ЭЦП</span>
+        </a>
+      </nav>
+
+      <!-- Оң жак баскычтар: Үн, KG/RU, Бааларды ачуу -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button type="button" id="sound-toggle-btn" onclick="toggleSoundEngine()" class="sfx-hover flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-xs font-semibold text-slate-200 transition-all" title="UX/UI Sound Effects">
+          <span id="sound-icon">🔊</span>
+          <span class="hidden sm:inline" id="sound-label" data-i18n="sound_on">Үн</span>
+        </button>
+
+        <div class="flex items-center bg-white/[0.06] border border-white/15 rounded-xl p-1" role="group" aria-label="Language switcher">
+          <button type="button" id="btn-ru" onclick="setLanguage('ru')" class="sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all text-slate-300 hover:text-white">
+            RU
+          </button>
+          <button type="button" id="btn-kg" onclick="setLanguage('kg')" class="sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 shadow-sm">
+            KG
+          </button>
+        </div>
+
+        <button type="button" onclick="openUnlockModal()" class="sfx-hover sfx-click px-3.5 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 hover:brightness-105 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-amber-500/20 transition-all active:scale-95 whitespace-nowrap" data-i18n="nav_cta">
+          Бааларды ачуу
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобилдик навигация -->
+    <div class="xl:hidden flex items-center justify-around border-t border-white/10 py-2 px-2 text-xs text-slate-300 bg-[#0B101B]/95 overflow-x-auto">
+      <a href="#services" class="py-1 px-2 hover:text-amber-400 whitespace-nowrap sfx-click" data-i18n="nav_services">Кызматтар</a>
+      <a href="#rules-quiz" class="py-1 px-2 hover:text-amber-400 whitespace-nowrap sfx-click" data-i18n="nav_filter">Эрежелер</a>
+      <a href="#tariffs" class="py-1 px-2 hover:text-amber-400 whitespace-nowrap sfx-click" data-i18n="nav_tariffs">Тарифтер</a>
+      <a href="#calculator" class="py-1 px-2 hover:text-amber-400 whitespace-nowrap sfx-click" data-i18n="nav_calc">Калькулятор</a>
+      <a href="#legal-contract" class="py-1 px-2 text-amber-300 font-semibold whitespace-nowrap sfx-click" data-i18n="nav_legal_short">Келишим ✍️</a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- 1. HERO БӨЛҮМҮ -->
+    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 px-4 sm:px-6 overflow-hidden">
+      <div class="pointer-events-none absolute top-14 right-[-8%] w-[560px] h-[2px] slash-beam -rotate-28 opacity-75"></div>
+      <div class="pointer-events-none absolute -top-24 left-1/4 w-[620px] h-[340px] bg-blue-600/15 blur-[130px] rounded-full"></div>
+      <div class="pointer-events-none absolute top-28 right-10 w-[440px] h-[300px] bg-amber-500/15 blur-[120px] rounded-full"></div>
+
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.07] border border-white/15 text-slate-100 text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+            <span data-i18n="hero_badge">QUBIX CREATIVE AGENCY · БИШКЕК · РАСМИЙ ПРОДАКШН</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black tracking-tight text-white leading-[1.12] mb-6" data-i18n="hero_title">
+            Бизнесиңиз үчүн <span class="amber-text">сатуучу Reels</span> тартуу, монтаж жана расмий кызматташуу
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200/90 leading-relaxed mb-8 max-w-2xl" data-i18n="hero_subtitle">
+            Сценарийден баштап динамикалуу тартуу, харизмалуу спикерлер жана After Effects монтажына чейин. Бардык баалар жабык — телефон номериңизди калтырып прайсты ачыңыз же түз эле электрондук кол коюу менен келишим түзүңүз.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 mb-10">
+            <button type="button" onclick="openUnlockModal()" class="sfx-hover sfx-click px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 hover:brightness-105 text-slate-950 font-extrabold text-center text-sm sm:text-base shadow-xl shadow-amber-500/20 transition-all active:scale-95 flex items-center justify-center gap-2.5">
+              <span>🔒</span>
+              <span data-i18n="hero_btn_primary">Бардык сырдуу бааларды ачуу</span>
+            </button>
+            <a href="#legal-contract" class="sfx-hover sfx-click px-7 py-4 rounded-2xl bg-white/[0.07] hover:bg-white/[0.13] border border-white/15 text-white font-semibold text-center text-sm sm:text-base transition-all flex items-center justify-center gap-2" data-i18n="hero_btn_legal">
+              <span>✍️</span>
+              <span>Офертага кол коюу (КР мыйзамы)</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-6 border-t border-white/10">
+            <div class="glass-card rounded-2xl p-4 sfx-hover">
+              <div class="text-amber-400 font-extrabold text-base sm:text-lg mb-1" data-i18n="stat_1_title">50% алдын ала төлөм</div>
+              <div class="text-xs text-slate-300" data-i18n="stat_1_desc">Тартуу күнүн брондоо үчүн расмий кепилдик</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4 sfx-hover">
+              <div class="text-sky-300 font-extrabold text-base sm:text-lg mb-1" data-i18n="stat_2_title">3–7 күндө даяр</div>
+              <div class="text-xs text-slate-300" data-i18n="stat_2_desc">2 айлампа акысыз оңдоо (правка) каралган</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4 sfx-hover">
+              <div class="text-emerald-300 font-extrabold text-base sm:text-lg mb-1" data-i18n="stat_3_title">Электрондук келишим</div>
+              <div class="text-xs text-slate-300" data-i18n="stat_3_desc">КР Граждандык кодексине ылайык онлайн кол коюу</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Оң жак 3D Showcase карточка -->
+        <div class="lg:col-span-5 tilt-stage">
+          <div id="hero-3d-card" class="glass-card tilt-card rounded-3xl p-6 sm:p-8 border-white/20 relative">
+            <div class="aspect-square max-h-[340px] mx-auto rounded-2xl bg-gradient-to-br from-[#162035] via-[#0E1422] to-[#1D2842] border border-white/15 flex flex-col items-center justify-center p-6 relative overflow-hidden shadow-inner">
+              <div class="absolute w-[145%] h-[2px] slash-beam -rotate-35"></div>
+              <div class="absolute -top-12 -right-12 w-40 h-40 bg-amber-500/20 rounded-full blur-2xl"></div>
+              <div class="absolute -bottom-12 -left-12 w-40 h-40 bg-blue-500/25 rounded-full blur-2xl"></div>
+
+              <svg class="w-full max-w-[270px] h-auto relative z-10 drop-shadow-2xl" viewBox="0 0 320 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="heroLogoMetal" x1="0" y1="20" x2="320" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#94A3B8"/>
+                    <stop offset="30%" stop-color="#E2E8F0"/>
+                    <stop offset="52%" stop-color="#FFFFFF"/>
+                    <stop offset="75%" stop-color="#CBD5E1"/>
+                    <stop offset="100%" stop-color="#F8FAFC"/>
+                  </linearGradient>
+                </defs>
+                <text x="160" y="60" text-anchor="middle" fill="url(#heroLogoMetal)" font-family="'Montserrat', sans-serif" font-weight="900" font-size="56" letter-spacing="4">QUBIX</text>
+                <text x="165" y="83" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', sans-serif" font-weight="600" font-size="11" letter-spacing="5.5">CREATIVE AGENCY</text>
+                <line x1="80" y1="98" x2="245" y2="10" stroke="url(#slashBeam)" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="179" cy="45" r="3.5" fill="#FFFFFF" filter="url(#glowFlare)"/>
+              </svg>
+
+              <div class="mt-6 flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] uppercase tracking-widest text-slate-200 font-semibold">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                <span data-i18n="card_status">Бишкек · Олуттуу бизнес долбоорлор үчүн</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between gap-4 pt-5 border-t border-white/10">
+              <div>
+                <div class="text-xs text-slate-300" data-i18n="hero_card_price_lbl">Бардык пакеттердин баасы</div>
+                <div class="text-sm font-bold text-white mt-0.5 flex items-center gap-2">
+                  <span class="secret-price-mask font-black text-amber-400">700 – 30 000+ сом</span>
+                  <span class="secret-badge-inline px-2.5 py-0.5 rounded-md bg-gradient-to-r from-blue-600 to-purple-600 text-[10px] font-bold uppercase tracking-wider text-white shadow" data-i18n="locked_tag">Сырдуу 🔒</span>
+                </div>
+              </div>
+              <button type="button" onclick="openUnlockModal()" class="sfx-hover sfx-click px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition-colors shrink-0" data-i18n="unlock_short_btn">
+                Ачуу →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. КЫЗМАТТАР (SERVICES) -->
+    <section id="services" class="py-18 sm:py-24 px-4 sm:px-6 border-t border-white/10">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]" data-i18n="services_kicker">01 · Кызматтар</span>
+            <h2 class="text-2xl sm:text-4xl font-black text-white mt-2" data-i18n="services_title">Толук циклдеги Reels продакшн</h2>
+          </div>
+          <p class="text-sm text-slate-300 max-w-md" data-i18n="services_sub">
+            Сиздин кеңсеңизде, дүкөнүңүздө, кофейняда же Бишкектеги ыңгайлуу локацияларда тартабыз. Локацияда жетиштүү табигый же ички жарык болушу шарт.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Кызмат 1 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-blue-500/20 border border-white/15 flex items-center justify-center text-sky-300 mb-5 text-xl">✍️</div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="srv_1_t">Сценарий жана воронка</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="srv_1_d">Алгачкы 3 секундда көңүл бурган хуктарды жана кардарды сатып алууга түрткөн сценарийлерди жазабыз.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-slate-400" data-i18n="price_lbl">Баасы:</span>
+              <span class="secret-price-mask font-bold text-white">Пакет ичинде</span>
+              <span class="secret-badge-inline text-amber-400 font-semibold cursor-pointer sfx-click" onclick="openUnlockModal()" data-i18n="secret_word">Сырдуу 🔒</span>
+            </div>
+          </div>
+
+          <!-- Кызмат 2 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-amber-500/20 border border-white/15 flex items-center justify-center text-amber-400 mb-5 text-xl">🎬</div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="srv_2_t">Локацияда тартуу</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="srv_2_d">Сиздин локациянын табигый же ички жарыгында динамикалуу ракурстар менен жогорку сапатта тартуу (жарык жабдуулары кардар тараптан).</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-slate-400" data-i18n="price_lbl">Баасы:</span>
+              <span class="secret-price-mask font-bold text-white">2 500 сомдон</span>
+              <span class="secret-badge-inline text-amber-400 font-semibold cursor-pointer sfx-click" onclick="openUnlockModal()" data-i18n="secret_word">Сырдуу 🔒</span>
+            </div>
+          </div>
+
+          <!-- Кызмат 3 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/20 border border-white/15 flex items-center justify-center text-emerald-300 mb-5 text-xl">⚡</div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="srv_3_t">After Effects монтаж</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="srv_3_d">Динамикалуу кесүүлөр, анимацияланган субтитрлер, моушн-графика жана саунд-дизайн.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-slate-400" data-i18n="price_lbl">Баасы:</span>
+              <span class="secret-price-mask font-bold text-white">700 – 1 200 сом</span>
+              <span class="secret-badge-inline text-amber-400 font-semibold cursor-pointer sfx-click" onclick="openUnlockModal()" data-i18n="secret_word">Сырдуу 🔒</span>
+            </div>
+          </div>
+
+          <!-- Кызмат 4 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-purple-500/20 border border-white/15 flex items-center justify-center text-purple-300 mb-5 text-xl">🎙️</div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="srv_4_t">Харизмалуу спикерлер</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="srv_4_d">Эгер өзүңүз кадрга чыккыңыз келбесе, биздин кесипкөй актёрлор продуктуңузду ишенимдүү сунуштап берет.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-slate-400" data-i18n="price_lbl">Баасы:</span>
+              <span class="secret-price-mask font-bold text-white">Пакет ичинде</span>
+              <span class="secret-badge-inline text-amber-400 font-semibold cursor-pointer sfx-click" onclick="openUnlockModal()" data-i18n="secret_word">Сырдуу 🔒</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. УБАКЫТТЫ АЛГАН АДАМДАРГА ФИЛЬТР & ИШТӨӨ ЭРЕЖЕЛЕРИ -->
+    <section id="rules-quiz" class="py-18 sm:py-24 px-4 sm:px-6 border-t border-white/10 bg-white/[0.02]">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-12">
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]" data-i18n="filter_kicker">02 · Ачык-айкындык жана тартип</span>
+          <h2 class="text-2xl sm:text-4xl font-black text-white mt-2" data-i18n="filter_title">Биз кимдер менен иштешебиз жана иш эрежелери</h2>
+          <p class="text-sm text-slate-300 mt-2 max-w-2xl" data-i18n="filter_sub">
+            Сиздин да, биздин да убактыбызды баалайбыз. Кызматташууну баштаардан мурун төмөнкү 4 негизги шарт менен таанышып, 15 секунддук экспресс-тесттен өтүңүз.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+          <!-- Сол жак: Иштөө эрежелери (Boundary Card) -->
+          <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold mb-5" data-i18n="rules_badge">
+                ⚖️ QUBIX Кызматташуу Стандарты
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-6" data-i18n="rules_card_title">Тартиптүү продакшн — так жыйынтык</h3>
+
+              <div class="space-y-4">
+                <div class="p-4 rounded-2xl bg-[#0B101B]/75 border border-white/10 flex items-start gap-3.5">
+                  <span class="text-amber-400 font-black text-base mt-0.5">01</span>
+                  <div>
+                    <div class="font-bold text-white text-sm" data-i18n="rule_1_t">50% алдын ала төлөм (предоплата)</div>
+                    <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="rule_1_d">Тартуу күнү жана команданын убактысы 50% алдын ала төлөмдөн кийин гана бекитилет. Калган 50% даяр монтаж тапшырылар алдында төлөнөт.</p>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0B101B]/75 border border-white/10 flex items-start gap-3.5">
+                  <span class="text-amber-400 font-black text-base mt-0.5">02</span>
+                  <div>
+                    <div class="font-bold text-white text-sm" data-i18n="rule_2_t">Локациядагы жарык шарты</div>
+                    <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="rule_2_d">Азырынча жарык жабдууларын алып барбайбыз. Тартуу өтүүчү кеңседе, дүкөндө же кофейняда жетиштүү жарык же терезеден түшкөн табигый жарык болушу зарыл.</p>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0B101B]/75 border border-white/10 flex items-start gap-3.5">
+                  <span class="text-amber-400 font-black text-base mt-0.5">03</span>
+                  <div>
+                    <div class="font-bold text-white text-sm" data-i18n="rule_3_t">2 айлампа акысыз оңдоо (правка)</div>
+                    <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="rule_3_d">Бекитилген сценарийдин алкагында 2 жолу акысыз оңдоо киргизилет. Сценарийден тышкары жаңы идеялар өзүнчө эсептелет.</p>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0B101B]/75 border border-white/10 flex items-start gap-3.5">
+                  <span class="text-amber-400 font-black text-base mt-0.5">04</span>
+                  <div>
+                    <div class="font-bold text-white text-sm" data-i18n="rule_4_t">Съёмканы жылдыруу тартиби</div>
+                    <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="rule_4_d">Тартуу күнүн 24 саат мурун эскертүү менен 1 жолу акысыз жылдырууга болот. 24 сааттан аз убакыт калганда жокко чыгарылса, задаток кайтарылбайт.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Оң жак: Интерактивдүү Экспресс-Тест (Readiness Quiz) -->
+          <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-amber-500/30">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-300 text-xs font-bold mb-5" data-i18n="quiz_badge">
+                🎯 Экспресс-тест · Долбоордун даярдыгы
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-i18n="quiz_title">Долбооруңуз тартууга даярбы?</h3>
+              <p class="text-xs sm:text-sm text-slate-300 mb-6" data-i18n="quiz_desc">3 суроого жооп берип, сизге эң ылайыктуу тарифти жана даярдык деңгээлиңизди аныктаңыз:</p>
+
+              <div class="space-y-5">
+                <!-- Суроо 1 -->
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-white mb-2" data-i18n="q1_label">1. Бизнесиңиздин максаты жана бюджети такталганбы?</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button type="button" onclick="selectQuizOption(1, 'yes', this)" class="quiz-btn-1 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q1_opt1">
+                      ✅ Ооба, сатууну өстүрүүгө даярбыз
+                    </button>
+                    <button type="button" onclick="selectQuizOption(1, 'browse', this)" class="quiz-btn-1 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q1_opt2">
+                      👀 Азырынча бааларды гана карап жатам
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Суроо 2 -->
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-white mb-2" data-i18n="q2_label">2. Тартуу өтүүчү локацияда жетиштүү жарык барбы?</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button type="button" onclick="selectQuizOption(2, 'light_ok', this)" class="quiz-btn-2 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q2_opt1">
+                      ☀️ Ооба, жарык локациябыз бар
+                    </button>
+                    <button type="button" onclick="selectQuizOption(2, 'edit_only', this)" class="quiz-btn-2 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q2_opt2">
+                      🎞️ Даяр видеолор бар, монтаж гана керек
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Суроо 3 -->
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-white mb-2" data-i18n="q3_label">3. 50% алдын ала төлөм жана келишим менен иштөөгө макулсузбу?</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button type="button" onclick="selectQuizOption(3, 'agree', this)" class="quiz-btn-3 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q3_opt1">
+                      🤝 Ооба, расмий келишим менен иштейбиз
+                    </button>
+                    <button type="button" onclick="selectQuizOption(3, 'unsure', this)" class="quiz-btn-3 sfx-hover sfx-click p-3 rounded-xl bg-[#0B101B]/80 border border-white/15 text-left text-xs font-medium text-slate-200 hover:border-amber-400 transition-all" data-i18n="q3_opt2">
+                      💬 Алгач менеджер менен кеңешүү керек
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Тесттин жыйынтыгы -->
+            <div id="quiz-result-box" class="mt-6 p-4 rounded-2xl bg-[#0B101B]/90 border border-white/15">
+              <div class="text-xs text-slate-400" data-i18n="quiz_placeholder">Жогорудагы 3 пунктту тандасаңыз, жеке рекомендация чыгат.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ТАРИФТЕР (100% СЫРДУУ БААЛАР) -->
+    <section id="tariffs" class="py-18 sm:py-24 px-4 sm:px-6 border-t border-white/10">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]" data-i18n="tariffs_kicker">03 · Тарифтер</span>
+            <h2 class="text-2xl sm:text-4xl font-black text-white mt-2" data-i18n="tariffs_title">Кызматташуу пакеттери</h2>
+          </div>
+
+          <div id="global-lock-banner" onclick="openUnlockModal()" class="sfx-hover sfx-click cursor-pointer inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-blue-500/15 border border-blue-500/40 text-blue-100 text-xs sm:text-sm font-medium hover:bg-blue-500/25 transition-colors">
+            <span id="global-lock-icon">🔒</span>
+            <span id="global-lock-text" data-i18n="tariffs_locked_hint">Бардык баалар жабык — ачуу үчүн номериңизди калтырыңыз</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+          <!-- Тариф 1: Монтаж гана -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-lg bg-white/10 text-slate-200 text-xs font-semibold mb-4" data-i18n="t1_tag">Баштапкы</div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-i18n="t1_name">Монтаж гана</h3>
+
+              <div class="my-5 p-4 rounded-2xl bg-[#0B101B]/85 border border-white/10 relative overflow-hidden">
+                <div class="secret-price-mask">
+                  <span class="text-2xl sm:text-3xl font-black text-white">700 – 1 200 сом</span>
+                  <span class="text-xs text-slate-400 block mt-0.5" data-i18n="per_reel">/ 1 ролик</span>
+                </div>
+                <div onclick="openUnlockModal()" class="secret-overlay sfx-click cursor-pointer absolute inset-0 flex items-center justify-center bg-[#0D1422]/80 backdrop-blur-[3px]">
+                  <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white text-xs font-extrabold tracking-wider uppercase shadow-lg">
+                    🔒 <span data-i18n="secret_pill">Сырдуу баа</span>
+                  </span>
+                </div>
+              </div>
+
+              <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t1_f1">Сиздин кадрларыңызды профессионалдуу монтаждоо</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t1_f2">Субтитр, түс коррекция жана динамикалык музыка</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t1_f3">2 айлампа акысыз оңдоо (правка)</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="handleTariffAction('Монтаж гана')" class="sfx-hover sfx-click w-full py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-bold text-sm transition-all active:scale-95 tariff-action-btn" data-i18n="btn_unlock_tariff">
+              Баасын ачуу жана тандоо
+            </button>
+          </div>
+
+          <!-- Тариф 2: Пакет 5–10 роликов -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-amber-500/50 relative sfx-hover">
+            <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 text-xs font-extrabold shadow-lg" data-i18n="popular_badge">
+              Популярдуу тандоо
+            </div>
+
+            <div>
+              <div class="inline-block px-3 py-1 rounded-lg bg-amber-500/20 text-amber-300 text-xs font-semibold mb-4" data-i18n="t2_tag">Толук тартуу</div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-i18n="t2_name">Пакет 5–10 роликов</h3>
+
+              <div class="my-5 p-4 rounded-2xl bg-[#0B101B]/85 border border-white/15 relative overflow-hidden">
+                <div class="secret-price-mask">
+                  <span class="text-2xl sm:text-3xl font-black text-amber-400">10 000 – 25 000 сом</span>
+                  <span class="text-xs text-slate-400 block mt-0.5" data-i18n="per_package">/ пакет (көлөмүнө жараша)</span>
+                </div>
+                <div onclick="openUnlockModal()" class="secret-overlay sfx-click cursor-pointer absolute inset-0 flex items-center justify-center bg-[#0D1422]/80 backdrop-blur-[3px]">
+                  <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white text-xs font-extrabold tracking-wider uppercase shadow-lg">
+                    🔒 <span data-i18n="secret_pill">Сырдуу баа</span>
+                  </span>
+                </div>
+              </div>
+
+              <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t2_f1">5–10 сатуучу сценарий иштеп чыгуу</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t2_f2">Локацияда тартуу + биздин спикер</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t2_f3">After Effects графика жана монтаж</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t2_f4">5–7 күндүн ичинде толук даяр болот</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="handleTariffAction('Пакет 5–10 роликов')" class="sfx-hover sfx-click w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 hover:brightness-105 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 transition-all active:scale-95 tariff-action-btn" data-i18n="btn_unlock_tariff">
+              Баасын ачуу жана тандоо
+            </button>
+          </div>
+
+          <!-- Тариф 3: Пакет Полный Reels -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between sfx-hover">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-lg bg-blue-500/20 text-blue-300 text-xs font-semibold mb-4" data-i18n="t3_tag">Максималдуу</div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-i18n="t3_name">Пакет Полный Reels</h3>
+
+              <div class="my-5 p-4 rounded-2xl bg-[#0B101B]/85 border border-white/10 relative overflow-hidden">
+                <div class="secret-price-mask">
+                  <span class="text-2xl sm:text-3xl font-black text-white">30 000+ сом</span>
+                  <span class="text-xs text-emerald-400 block mt-0.5" data-i18n="t3_promo_sub">Жаңы кардарларга сыноо баасы: 2 500 сом / ролик</span>
+                </div>
+                <div onclick="openUnlockModal()" class="secret-overlay sfx-click cursor-pointer absolute inset-0 flex items-center justify-center bg-[#0D1422]/80 backdrop-blur-[3px]">
+                  <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white text-xs font-extrabold tracking-wider uppercase shadow-lg">
+                    🔒 <span data-i18n="secret_pill">Сырдуу баа</span>
+                  </span>
+                </div>
+              </div>
+
+              <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t3_f1">Айлык контент-стратегия жана нишаны талдоо</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t3_f2">15–30 ролик (тартуу + спикер + монтаж)</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="t3_f3">Жеке продюсер жана расмий келишимдик тейлөө</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="handleTariffAction('Пакет Полный Reels')" class="sfx-hover sfx-click w-full py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-bold text-sm transition-all active:scale-95 tariff-action-btn" data-i18n="btn_unlock_tariff">
+              Баасын ачуу жана тандоо
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ИНТЕРАКТИВДҮҮ КАЛЬКУЛЯТОР -->
+    <section id="calculator" class="py-18 sm:py-24 px-4 sm:px-6 border-t border-white/10 bg-white/[0.02]">
+      <div class="max-w-5xl mx-auto">
+        <div class="glass-card rounded-3xl p-6 sm:p-10 border-white/15">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div>
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]" data-i18n="calc_kicker">04 · Калькулятор</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-white mt-1.5" data-i18n="calc_title">Өз пакетиңизди эсептеңиз</h2>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm font-semibold mb-2">
+                  <span class="text-slate-200" data-i18n="calc_count_lbl">Роликтердин саны:</span>
+                  <span id="calc-count-display" class="text-amber-400 font-black text-base">8 ролик</span>
+                </div>
+                <input type="range" id="calc-slider" min="1" max="20" value="8" oninput="updateCalculator(true)" class="w-full accent-amber-500 cursor-pointer h-2 bg-white/15 rounded-lg" />
+                <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                  <span>1</span>
+                  <span>5</span>
+                  <span>10</span>
+                  <span>15</span>
+                  <span>20</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label class="sfx-hover sfx-click flex items-center gap-3 p-3.5 rounded-xl bg-[#0B101B]/75 border border-white/10 cursor-pointer hover:border-amber-400/40 transition-colors">
+                  <input type="checkbox" id="opt-shooting" checked onchange="updateCalculator(true)" class="w-4 h-4 accent-amber-500 rounded" />
+                  <span class="text-xs sm:text-sm font-medium text-slate-100" data-i18n="calc_opt_shoot">Оператордук тартуу</span>
+                </label>
+                <label class="sfx-hover sfx-click flex items-center gap-3 p-3.5 rounded-xl bg-[#0B101B]/75 border border-white/10 cursor-pointer hover:border-amber-400/40 transition-colors">
+                  <input type="checkbox" id="opt-speaker" checked onchange="updateCalculator(true)" class="w-4 h-4 accent-amber-500 rounded" />
+                  <span class="text-xs sm:text-sm font-medium text-slate-100" data-i18n="calc_opt_speaker">Биздин спикер / актёр</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 p-6 rounded-2xl bg-[#0B101B]/90 border border-white/15 text-center relative overflow-hidden">
+              <div class="text-xs uppercase tracking-widest text-slate-300 font-bold mb-2" data-i18n="calc_est_lbl">Болжолдуу баасы</div>
+
+              <div class="my-4 relative py-4">
+                <div id="calc-price-output" class="secret-price-mask text-3xl sm:text-4xl font-black text-white">
+                  18 400 сом
+                </div>
+                <div onclick="openUnlockModal()" class="secret-overlay sfx-click cursor-pointer absolute inset-0 flex items-center justify-center">
+                  <span class="px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                    🔒 <span data-i18n="calc_unlock_pill">Номериңизди жазып ачыңыз</span>
+                  </span>
+                </div>
+              </div>
+
+              <button type="button" onclick="applyCalculatorToForm()" class="sfx-hover sfx-click w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-white to-slate-200 text-slate-950 font-extrabold text-xs sm:text-sm hover:from-amber-300 hover:to-amber-400 transition-all" data-i18n="calc_cta_btn">
+                Эсепти ачуу жана буйрутма берүү
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ЮРИДИКАЛЫК ОФЕРТА ЖАНА ЭЛЕКТРОНДУК КОЛ КОЮУ (КР МЫЙЗАМЫНА ЫЛАЙЫК) -->
+    <section id="legal-contract" class="py-20 sm:py-28 px-4 sm:px-6 border-t border-white/10">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-12">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-xs font-bold mb-3">
+            <span>🏛️</span>
+            <span data-i18n="legal_badge">КР Граждандык кодекси (396–398-бер.) · «Электрондук кол тамга жөнүндө» КР Мыйзамы</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-black text-white" data-i18n="legal_title">Расмий Публикалык Оферта жана Электрондук Кол Коюу</h2>
+          <p class="text-sm text-slate-300 mt-2 max-w-3xl" data-i18n="legal_subtitle">
+            Олуттуу кызматташууну баштоо үчүн төмөнкү келишим шарттары менен таанышып, электрондук кол тамгаңызды коюңуз. Кол коюлган келишим юридикалык күчкө ээ болуп, дароо WhatsApp (+996 507 229 419) аркылуу тастыкталат.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Сол жак: Толук Юридикалык Оферта тексти -->
+          <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+              <div>
+                <div class="text-xs text-amber-400 font-bold uppercase tracking-wider" data-i18n="doc_header_tag">ДОКУМЕНТ № QBX-OFFER-2026</div>
+                <h3 class="text-lg sm:text-xl font-bold text-white mt-0.5" data-i18n="doc_title">Видеопродакшн кызматтарын көрсөтүү боюнча Публикалык Оферта</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-semibold text-slate-200 shrink-0">Бишкек ш.</span>
+            </div>
+
+            <div class="legal-scroll max-h-[470px] overflow-y-auto pr-3 space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed" id="legal-document-body">
+              <div data-i18n="legal_text_full">
+                <p><strong class="text-white">1. Жалпы жоболор:</strong> Бул документ «QUBIX Creative Agency» (мындан ары — «Аткаруучу») тарабынан Кыргыз Республикасынын Граждандык кодексинин 396–398-беренелерине ылайык жарыяланган расмий публикалык оферта болуп саналат. Бул келишимге электрондук кол тамга коюу (акцепт) «Электрондук кол тамга жөнүндө» КР Мыйзамына ылайык кагаз жүзүндөгү кол тамгага теңештирилет.</p>
+                <p><strong class="text-white">2. Келишимдин предмети:</strong> Аткаруучу Заказчынын тапшырмасы боюнча Reels / кыска вертикалдуу видеороликтердин сценарийин түзүү, локацияда видео тартуу, монтаждоо жана графикалык жасалгалоо кызматтарын көрсөтөт, ал эми Заказчы кызмат акысын өз убагында төлөөгө милдеттенет.</p>
+                <p><strong class="text-white">3. Эсептешүү тартиби жана алдын ала төлөм:</strong> Тартуу күнүн брондоо жана сценарий жазууну баштоо үчүн Заказчы бекитилген пакеттин <span class="text-amber-300 font-semibold">50% өлчөмүндө алдын ала төлөм (задаток)</span> жүргүзөт. Калган 50% даяр видеолордун водяной белгиси (watermark) бар превьюсу бекитилгенден кийин, оригинал файлдарды алуудан мурун төлөнөт.</p>
+                <p><strong class="text-white">4. Тартуу шарттары жана жарык боюнча милдеттенме:</strong> Видео тартуу Бишкек шаарынын аймагында Заказчынын кеңсесинде, дүкөнүндө, кофейнясында же макулдашылган локацияда өткөрүлөт. <span class="text-amber-300 font-semibold">Заказчы тартуу локациясында жетиштүү табигый же ички жарык болушун камсыздайт</span> (Аткаруучу тарабынан кошумча жарык жабдуулары алынып барылбайт).</p>
+                <p><strong class="text-white">5. Мөөнөттөр жана оңдоолор (правкалар):</strong> Даяр роликтер тартуу аяктаган күндөн тартып 3–7 жумушчу күндүн ичинде тапшырылат. Бекитилген ТЗнын (техникалык тапшырманын) алкагында <span class="text-white font-semibold">2 айлампа акысыз оңдоо</span> каралган. ТЗдан тышкары кошумча өзгөртүүлөр өзүнчө тариф боюнча төлөнөт.</p>
+                <p><strong class="text-white">6. Съёмканы жылдыруу жана жокко чыгаруу:</strong> Заказчы тартуу күнүн белгиленген убакыттан кеминде 24 саат мурун эскертүү менен 1 жолу акысыз жылдырууга укуктуу. Эгер Заказчы тарабынан 24 сааттан аз убакыт калганда тартуу жокко чыгарылса, команданын брондолгон убактысы үчүн төлөнгөн 50% задаток кайтарылбайт.</p>
+                <p><strong class="text-white">7. Жеке маалыматтарды коргоо:</strong> Заказчы өзүнүн аты-жөнүн, телефон номерин жана реквизиттерин «Жеке мүнөздөгү маалымат жөнүндө» КР Мыйзамына ылайык келишим түзүү жана байланышуу максатында иштетүүгө макулдук берет.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Оң жак: Электрондук Кол Коюу Формасы жана Canvas -->
+          <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8 border-amber-500/40">
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-i18n="sign_box_title">Электрондук кол коюу (Акцепт)</h3>
+            <p class="text-xs text-slate-300 mb-5" data-i18n="sign_box_sub">Төмөнкү маалыматтарды толтуруп, манжаңыз же чычкан (мышь) менен кол тамгаңызды коюңуз — кол тамгаңыз түшүрүлгөн расмий сертификат (PNG) дароо даярдалып, WhatsApp'ка жөнөтүлөт:</p>
+
+            <form id="electronic-contract-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="sign_lbl_fio">Аты-жөнүңүз / ЖИ / ЖЧК *</label>
+                  <input type="text" id="contract-client-name" required placeholder="Асанов Айбек / ЖЧК «Ала-Тоо»" class="sfx-click w-full rounded-xl px-3.5 py-3 text-sm qubix-input" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="sign_lbl_phone">Телефон номериңиз *</label>
+                  <input type="tel" id="contract-client-phone" required placeholder="+996 ___ __ __ __" class="sfx-click w-full rounded-xl px-3.5 py-3 text-sm qubix-input font-semibold" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="sign_lbl_pkg">Тандалган пакет *</label>
+                  <select id="contract-service" class="sfx-click w-full rounded-xl px-3.5 py-3 text-sm qubix-input">
+                    <option value="Пакет 5–10 роликов">Пакет 5–10 роликов</option>
+                    <option value="Монтаж гана">Монтаж гана</option>
+                    <option value="Пакет Полный Reels">Пакет Полный Reels</option>
+                    <option value="Сыноочу 1 Reels (2 500 сом)">Сыноочу 1 Reels</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="sign_lbl_inn">ИНН же Паспорт № (милдеттүү эмес)</label>
+                  <input type="text" id="contract-client-inn" placeholder="ИНН / ID паспорт" class="sfx-click w-full rounded-xl px-3.5 py-3 text-sm qubix-input" />
+                </div>
+              </div>
+
+              <!-- HTML5 Canvas Signature Pad -->
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label class="text-xs font-semibold text-amber-300" data-i18n="sign_canvas_lbl">✍️ Бул жерге кол коюңуз (манжа же мышь менен):</label>
+                  <button type="button" onclick="clearSignaturePad()" class="sfx-hover sfx-click text-xs text-slate-300 hover:text-rose-400 underline" data-i18n="sign_clear_btn">
+                    Тазалоо ↺
+                  </button>
+                </div>
+                <div class="rounded-2xl border-2 border-dashed border-amber-500/40 bg-[#080C14] overflow-hidden relative">
+                  <canvas id="signature-canvas" class="w-full h-36 block"></canvas>
+                  <div id="signature-placeholder" class="pointer-events-none absolute inset-0 flex items-center justify-center text-xs text-slate-500 select-none" data-i18n="sign_placeholder">
+                    Кол тамгаңызды ушул талаага чийиңиз...
+                  </div>
+                </div>
+              </div>
+
+              <!-- Юридикалык макулдук чекбоксу -->
+              <label class="sfx-click flex items-start gap-3 p-3 rounded-xl bg-white/[0.04] border border-white/10 cursor-pointer">
+                <input type="checkbox" id="legal-agree-checkbox" required class="mt-0.5 w-4 h-4 accent-amber-500 rounded shrink-0" />
+                <span class="text-xs text-slate-200 leading-relaxed" data-i18n="sign_checkbox_text">
+                  Мен Публикалык Офертанын бардык шарттары (50% алдын ала төлөм, локациядагы жарык шарты, 2 айлампа оңдоо) менен тааныштым, КР «Электрондук кол тамга жөнүндө» мыйзамына ылайык кызматташууга макулмун жана жеке маалыматтарымды иштетүүгө уруксат берем.
+                </span>
+              </label>
+
+              <div id="contract-error" class="hidden rounded-xl p-3 text-xs font-medium bg-rose-500/15 border border-rose-500/40 text-rose-300"></div>
+
+              <button type="submit" class="sfx-hover sfx-click w-full py-4 px-6 rounded-xl bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-400 hover:brightness-105 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/20 transition-all active:scale-95" data-i18n="sign_submit_btn">
+                ✍️ Келишимге кол коюу жана WhatsApp'ка жөнөтүү
+              </button>
+            </form>
+
+            <!-- Кол коюлгандан кийинки расмий Электрондук Сертификат (PNG сүрөтү менен) -->
+            <div id="signed-certificate-box" class="hidden mt-6 p-5 sm:p-6 rounded-2xl bg-[#0B101B] border-2 border-emerald-400/60 space-y-4">
+              <div class="flex items-center justify-between border-b border-white/15 pb-3">
+                <div>
+                  <div class="text-[11px] font-bold uppercase tracking-widest text-emerald-400" data-i18n="cert_badge">✅ КОЛ ТАМГА МЕНЕН СЕРТИФИКАТ ДАЯРДАЛДЫ</div>
+                  <div class="text-base font-black text-white mt-0.5" id="cert-contract-id">№ QBX-2026-0000</div>
+                </div>
+                <div class="text-right text-[11px] text-slate-400" id="cert-timestamp">27.11.2026</div>
+              </div>
+
+              <!-- Генерацияланган расмий PNG Сертификаттын превьюсу -->
+              <div class="rounded-xl overflow-hidden border border-white/20 bg-slate-900 shadow-lg">
+                <img id="cert-generated-png" alt="QUBIX Signed Certificate" class="w-full h-auto block" />
+              </div>
+
+              <!-- WhatsApp'ка сүрөттү тиркөө боюнча кыска нускама -->
+              <div class="p-3.5 rounded-xl bg-amber-500/15 border border-amber-400/40 text-xs text-amber-100 leading-relaxed" data-i18n="cert_attach_guide">
+                <strong>📎 Маанилүү кадам:</strong> Кол тамгаңыз түшүрүлгөн сертификат сүрөтү (PNG) түзмөгүңүзгө жүктөлдү жана буферге көчүрүлдү! Ачылган WhatsApp чатына кирип, сүрөттү <strong>«Вставить» (Ctrl+V)</strong> же <strong>скрепка (📎)</strong> аркылуу текстке кошуп жөнөтүп коюңуз.
+              </div>
+
+              <div id="cert-copy-status" class="hidden text-xs font-semibold text-emerald-300 text-center"></div>
+
+              <div class="no-print grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                <a id="cert-whatsapp-link" href="https://wa.me/996507229419" target="_blank" rel="noopener noreferrer" class="sfx-hover sfx-click sm:col-span-2 py-3.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-extrabold text-xs sm:text-sm text-center shadow-lg transition-all" data-i18n="cert_wa_btn">
+                  📲 WhatsApp'ты ачуу (+996 507 229 419) →
+                </a>
+                <button type="button" id="btn-copy-cert-img" onclick="copyGeneratedCertificateImage()" class="sfx-hover sfx-click py-2.5 px-3.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/40 text-amber-200 font-bold text-xs transition-all" data-i18n="cert_copy_img_btn">
+                  📋 Сүрөттү буферге көчүрүү
+                </button>
+                <a id="cert-download-png-link" download="QUBIX_Dogovor.png" href="#" class="sfx-hover sfx-click py-2.5 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs text-center transition-all" data-i18n="cert_download_btn">
+                  ⬇️ Сүрөттү кайра жүктөө (PNG)
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. АРЫЗ — 1 БАСУУ -->
+    <section id="order-section" class="relative py-20 sm:py-28 px-4 sm:px-6 border-t border-white/10 overflow-hidden">
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="mb-10 sm:mb-12">
+          <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+            <span data-i18n="order_title_prefix">Арыз —</span> <span class="amber-text" data-i18n="order_title_accent">1 басуу</span>
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-3 max-w-xl" data-i18n="order_subtitle">
+            Байланышыңызды калтырыңыз — бардык сырдуу баалар дароо ачылат жана арызыңыз түз WhatsApp (+996 507 229 419) номерине жиберилет.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
+
+          <!-- Сол жак карточка: Заказ берүү формасы -->
+          <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-6" data-i18n="form_card_title">Заказ берүү</h3>
+
+            <form id="qubix-order-form" class="space-y-4">
+              <div>
+                <label for="service-select" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="label_service">Кызмат</label>
+                <select id="service-select" name="service" class="sfx-click w-full rounded-xl px-4 py-3.5 text-sm qubix-input">
+                  <option value="Пакет 5–10 роликов" data-i18n="opt_pkg_5_10">Пакет 5–10 роликов (Баасы сырдуу 🔒)</option>
+                  <option value="Монтаж гана" data-i18n="opt_edit_only">Монтаж гана (Баасы сырдуу 🔒)</option>
+                  <option value="Пакет Полный Reels" data-i18n="opt_full_reels">Пакет Полный Reels (Баасы сырдуу 🔒)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="client-name" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="label_name">Атыңыз *</label>
+                <input type="text" id="client-name" name="name" required placeholder="Айбек Замирбеков" class="sfx-click w-full rounded-xl px-4 py-3.5 text-sm qubix-input" />
+              </div>
+
+              <div>
+                <label for="client-phone" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="label_phone">Телефон номериңиз *</label>
+                <input type="tel" id="client-phone" name="phone" required placeholder="+996 ___ __ __ __" class="sfx-click w-full rounded-xl px-4 py-3.5 text-sm qubix-input font-semibold" />
+              </div>
+
+              <div>
+                <label for="client-niche" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="label_niche">Бизнес ниши</label>
+                <input type="text" id="client-niche" name="niche" placeholder="Кофейня, стоматология, кийим..." class="sfx-click w-full rounded-xl px-4 py-3.5 text-sm qubix-input" />
+              </div>
+
+              <div>
+                <label for="client-comment" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="label_comment">Комментарий (милдеттүү эмес)</label>
+                <textarea id="client-comment" name="comment" rows="2" placeholder="Канча ролик керек же кандай идеяңыз бар?" class="sfx-click w-full rounded-xl px-4 py-3 text-sm qubix-input resize-none"></textarea>
+              </div>
+
+              <div id="form-feedback" class="hidden rounded-xl p-4 text-sm font-medium"></div>
+
+              <div class="pt-2">
+                <button type="submit" id="submit-order-btn" class="sfx-hover sfx-click w-full py-4 px-6 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 hover:brightness-105 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition-all active:scale-95" data-i18n="btn_submit_unlock">
+                  Жөнөтүү, бааларды ачуу жана WhatsApp'ка өтүү
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Оң жак карточка: Сырдуу баа стикери -->
+          <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden border-blue-500/40">
+            <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white leading-snug mb-3" data-i18n="promo_card_title">
+                Пакет Полный Reels: жаңы кардарлар үчүн атайын баа
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300" data-i18n="promo_card_desc">
+                Биринчи сыноо тартууга же толук пакетке жабык арзандатуу каралган.
+              </p>
+            </div>
+
+            <div class="my-10 py-10 px-4 rounded-2xl bg-[#0B101B]/90 border border-white/15 relative flex flex-col items-center justify-center text-center">
+              <div id="promo-secret-content" class="secret-price-mask">
+                <div class="text-xs uppercase tracking-widest text-amber-400 font-bold mb-1" data-i18n="promo_unlocked_label">Атайын сунуш ачылды!</div>
+                <div class="text-3xl sm:text-4xl font-black text-white">2 500 СОМ</div>
+                <div class="text-xs text-slate-300 mt-1" data-i18n="promo_unlocked_sub">1 сыноочу Reels (сценарий + тартуу + монтаж)</div>
+              </div>
+
+              <div id="promo-secret-badge" onclick="document.getElementById('client-phone').focus()" class="secret-sticker sfx-hover sfx-click cursor-pointer absolute px-6 py-3.5 rounded-2xl text-center">
+                <div class="text-[11px] font-extrabold uppercase tracking-widest text-blue-100" data-i18n="badge_line_1">СЫРДУУ БААСЫ</div>
+                <div class="text-lg sm:text-xl font-black text-white tracking-wide mt-0.5">•••• СОМ</div>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <p id="promo-bottom-hint" class="text-xs sm:text-sm text-slate-200 leading-relaxed" data-i18n="promo_bottom_hint">
+                Баасын жана арзандатууну ачуу үчүн сол жактагы формага телефон номериңизди жазыңыз.
+              </p>
+              <a href="https://wa.me/996507229419?text=%D0%A1%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0%D1%82%D1%81%D1%8B%D0%B7%D0%B1%D1%8B!%20QUBIX%20Reels%20%D0%B1%D0%BE%D1%8E%D0%BD%D1%87%D0%B0%20%D0%B1%D0%B0%D0%B0%D0%BB%D0%B0%D1%80%D0%B4%D1%8B%20%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%B8%D0%BD%20%D0%B4%D0%B5%D0%B3%D0%B5%D0%BC." target="_blank" rel="noopener noreferrer" class="sfx-hover sfx-click inline-flex items-center gap-2 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+                <span data-i18n="wa_quick_link">Же WhatsApp (+996 507 229 419) аркылуу түз жазуу →</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-10 px-4 sm:px-6 text-xs text-slate-400 relative z-10 bg-[#080C14]">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-black text-white text-base tracking-widest" style="font-family: 'Montserrat', sans-serif;">QUBIX</span>
+        <span class="text-slate-600">|</span>
+        <span>CREATIVE AGENCY · Бишкек · +996 507 229 419</span>
+      </div>
+      <div data-i18n="footer_note">Бизнес үчүн Reels тартуу, монтаж жана расмий электрондук келишим</div>
+    </div>
+  </footer>
+
+  <!-- ТЕЗ БАА АЧУУ МОДАЛДЫК ТЕРЕЗЕСИ -->
+  <div id="unlock-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#060911]/85 backdrop-blur-lg">
+    <div class="glass-card rounded-3xl max-w-md w-full p-6 sm:p-8 border-white/25 relative">
+      <button type="button" onclick="closeUnlockModal()" class="sfx-hover sfx-click absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-lg">✕</button>
+
+      <div class="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400 mb-4 text-xl">
+        🔒
+      </div>
+
+      <h3 class="text-xl sm:text-2xl font-black text-white mb-2" data-i18n="modal_title">Бардык бааларды ачуу</h3>
+      <p class="text-xs sm:text-sm text-slate-300 mb-5" data-i18n="modal_desc">
+        Телефон номериңизди жазыңыз — сайттагы бардык пакеттердин, кызматтардын жана калькулятордун баалары ошол замат ачылат.
+      </p>
+
+      <form id="quick-unlock-form" class="space-y-3.5">
+        <input type="text" id="modal-name" placeholder="Атыңыз (милдеттүү эмес)" class="sfx-click w-full rounded-xl px-4 py-3 text-sm qubix-input" />
+        <input type="tel" id="modal-phone" required placeholder="+996 ___ __ __ __" class="sfx-click w-full rounded-xl px-4 py-3.5 text-sm qubix-input font-semibold" />
+        <div id="modal-error" class="hidden text-xs text-rose-400 font-medium"></div>
+        <button type="submit" class="sfx-hover sfx-click w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 text-slate-950 font-extrabold text-sm shadow-lg transition-all active:scale-95" data-i18n="modal_btn">
+          Бааларды азыр ачуу 🔓
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- WhatsApp калкып туруучу баскычы (996507229419) -->
+  <a href="https://wa.me/996507229419?text=%D0%A1%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0%D1%82%D1%81%D1%8B%D0%B7%D0%B1%D1%8B!%20QUBIX%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D1%82%D0%B0%D1%80%D1%82%D1%83%D1%83%20%D0%B1%D0%BE%D1%8E%D0%BD%D1%87%D0%B0%20%D0%BA%D0%B0%D0%B9%D1%80%D1%8B%D0%BB%D1%8B%D0%BF%20%D0%B6%D0%B0%D1%82%D0%B0%D0%BC." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp QUBIX" class="sfx-hover sfx-click fixed bottom-5 left-5 z-40 p-3.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-emerald-500/30 transition-transform hover:scale-110 active:scale-95 flex items-center justify-center">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+  </a>
+
+  <script>
+    // ==========================================
+    // 1. НЕГИЗГИ КОНФИГУРАЦИЯ (WHATSAPP НОМЕР)
+    // ==========================================
+    const OWNER_WHATSAPP = "996507229419";
+
+    // ==========================================
+    // 2. ТЕЛЕФОН НОМЕРИН АВТО-ФОРМАТТОО (+996 XXX XX XX XX)
+    // ==========================================
+    function formatKGPhone(raw) {
+      let digits = String(raw || '').replace(/\D/g, '');
+      if (!digits) return '';
+
+      if (digits.startsWith('996')) {
+        digits = digits.slice(3);
+      } else if (digits.startsWith('0')) {
+        digits = digits.slice(1);
+      }
+
+      digits = digits.slice(0, 9);
+
+      let formatted = '+996';
+      if (digits.length > 0) formatted += ' ' + digits.slice(0, 3);
+      if (digits.length > 3) formatted += ' ' + digits.slice(3, 5);
+      if (digits.length > 5) formatted += ' ' + digits.slice(5, 7);
+      if (digits.length > 7) formatted += ' ' + digits.slice(7, 9);
+      return formatted;
+    }
+
+    function attachPhoneFormatter(inputId) {
+      const el = document.getElementById(inputId);
+      if (!el) return;
+      el.addEventListener('input', function() {
+        const clean = formatKGPhone(this.value);
+        this.value = clean;
+      });
+      el.addEventListener('focus', function() {
+        if (!this.value.trim()) {
+          this.value = '+996 ';
+        }
+      });
+      el.addEventListener('blur', function() {
+        if (this.value.trim() === '+996') {
+          this.value = '';
+        }
+      });
+    }
+
+    // ==========================================
+    // 3. WEB AUDIO API — UX/UI SOUND ENGINE
+    // ==========================================
+    const SoundEngine = {
+      ctx: null,
+      enabled: true,
+      lastHoverTime: 0,
+
+      init() {
+        if (!this.ctx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (AudioContext) this.ctx = new AudioContext();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume().catch(() => {});
+        }
+      },
+
+      playHover() {
+        if (!this.enabled) return;
+        const nowMs = performance.now();
+        if (nowMs - this.lastHoverTime < 65) return;
+        this.lastHoverTime = nowMs;
+
+        this.init();
+        if (!this.ctx || this.ctx.state !== 'running') return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(920, now);
+        osc.frequency.exponentialRampToValueAtTime(1280, now + 0.028);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.025, now + 0.006);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.032);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.035);
+      },
+
+      playClick() {
+        if (!this.enabled) return;
+        this.init();
+        if (!this.ctx || this.ctx.state !== 'running') return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(160, now + 0.055);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.085, now + 0.005);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.06);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.065);
+      },
+
+      playTick() {
+        if (!this.enabled) return;
+        this.init();
+        if (!this.ctx || this.ctx.state !== 'running') return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(740, now);
+        osc.frequency.exponentialRampToValueAtTime(600, now + 0.02);
+
+        gain.gain.setValueAtTime(0.03, now);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.022);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.025);
+      },
+
+      playUnlockChord() {
+        if (!this.enabled) return;
+        this.init();
+        if (!this.ctx || this.ctx.state !== 'running') return;
+
+        const now = this.ctx.currentTime;
+        const notes = [523.25, 659.25, 783.99, 1046.50];
+
+        notes.forEach((freq, idx) => {
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          const start = now + idx * 0.055;
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, start);
+
+          gain.gain.setValueAtTime(0.0001, start);
+          gain.gain.linearRampToValueAtTime(0.065, start + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.45);
+
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(start);
+          osc.stop(start + 0.48);
+        });
+      }
+    };
+
+    ['pointerdown', 'keydown'].forEach(evt => {
+      window.addEventListener(evt, () => SoundEngine.init(), { once: true });
+    });
+
+    function toggleSoundEngine() {
+      SoundEngine.enabled = !SoundEngine.enabled;
+      const iconEl = document.getElementById('sound-icon');
+      const labelEl = document.getElementById('sound-label');
+      if (SoundEngine.enabled) {
+        iconEl.textContent = '🔊';
+        labelEl.textContent = currentLang === 'kg' ? 'Үн' : 'Звук';
+        SoundEngine.playClick();
+      } else {
+        iconEl.textContent = '🔇';
+        labelEl.textContent = currentLang === 'kg' ? 'Өчүк' : 'Выкл';
+      }
+    }
+
+    function bindSoundEvents() {
+      document.querySelectorAll('.sfx-hover, button, a, summary').forEach(el => {
+        if (!el.dataset.sfxHoverBound) {
+          el.addEventListener('mouseenter', () => SoundEngine.playHover());
+          el.dataset.sfxHoverBound = 'true';
+        }
+      });
+      document.querySelectorAll('.sfx-click, button, a, summary').forEach(el => {
+        if (!el.dataset.sfxClickBound) {
+          el.addEventListener('click', () => SoundEngine.playClick());
+          el.dataset.sfxClickBound = 'true';
+        }
+      });
+    }
+
+    // ==========================================
+    // 4. ЭЛЕКТРОНДУК КОЛ КОЮУ (CANVAS SIGNATURE PAD)
+    // ==========================================
+    const sigCanvas = document.getElementById('signature-canvas');
+    const sigCtx = sigCanvas ? sigCanvas.getContext('2d') : null;
+    let isDrawing = false;
+    let hasSignatureDrawn = false;
+
+    function resizeSignatureCanvas() {
+      if (!sigCanvas || !sigCtx) return;
+      const rect = sigCanvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      sigCanvas.width = rect.width * dpr;
+      sigCanvas.height = rect.height * dpr;
+      sigCtx.scale(dpr, dpr);
+      sigCtx.lineWidth = 2.6;
+      sigCtx.lineCap = 'round';
+      sigCtx.lineJoin = 'round';
+      sigCtx.strokeStyle = '#F59E0B';
+    }
+
+    function getCanvasCoords(e) {
+      const rect = sigCanvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return {
+        x: clientX - rect.left,
+        y: clientY - rect.top
+      };
+    }
+
+    function startSignatureDraw(e) {
+      isDrawing = true;
+      hasSignatureDrawn = true;
+      document.getElementById('signature-placeholder').style.display = 'none';
+      const pos = getCanvasCoords(e);
+      sigCtx.beginPath();
+      sigCtx.moveTo(pos.x, pos.y);
+    }
+
+    function moveSignatureDraw(e) {
+      if (!isDrawing) return;
+      if (e.cancelable) e.preventDefault();
+      const pos = getCanvasCoords(e);
+      sigCtx.lineTo(pos.x, pos.y);
+      sigCtx.stroke();
+    }
+
+    function endSignatureDraw() {
+      isDrawing = false;
+    }
+
+    function clearSignaturePad() {
+      if (!sigCanvas || !sigCtx) return;
+      const rect = sigCanvas.getBoundingClientRect();
+      sigCtx.clearRect(0, 0, rect.width, rect.height);
+      hasSignatureDrawn = false;
+      document.getElementById('signature-placeholder').style.display = 'flex';
+    }
+
+    if (sigCanvas) {
+      sigCanvas.addEventListener('mousedown', startSignatureDraw);
+      sigCanvas.addEventListener('mousemove', moveSignatureDraw);
+      window.addEventListener('mouseup', endSignatureDraw);
+
+      sigCanvas.addEventListener('touchstart', startSignatureDraw, { passive: false });
+      sigCanvas.addEventListener('touchmove', moveSignatureDraw, { passive: false });
+      sigCanvas.addEventListener('touchend', endSignatureDraw);
+    }
+
+    // ==========================================
+    // 5. ЭКСПРЕСС-ТЕСТ (ANTI-TIME-WASTER QUIZ)
+    // ==========================================
+    const quizAnswers = { 1: null, 2: null, 3: null };
+
+    function selectQuizOption(qNum, val, btnEl) {
+      quizAnswers[qNum] = val;
+      document.querySelectorAll(`.quiz-btn-${qNum}`).forEach(b => {
+        b.classList.remove('border-amber-400', 'bg-amber-500/20', 'text-white');
+        b.classList.add('border-white/15', 'bg-[#0B101B]/80', 'text-slate-200');
+      });
+      btnEl.classList.remove('border-white/15', 'bg-[#0B101B]/80', 'text-slate-200');
+      btnEl.classList.add('border-amber-400', 'bg-amber-500/20', 'text-white');
+
+      evaluateQuiz();
+    }
+
+    function evaluateQuiz() {
+      if (!quizAnswers[1] || !quizAnswers[2] || !quizAnswers[3]) return;
+      const box = document.getElementById('quiz-result-box');
+      SoundEngine.playUnlockChord();
+
+      let recPackage = "Пакет 5–10 роликов";
+      let msg = "";
+
+      if (quizAnswers[2] === 'edit_only') {
+        recPackage = "Монтаж гана";
+        msg = currentLang === 'kg'
+          ? "✅ <strong>Сизге «Монтаж гана» тарифи ылайыктуу!</strong> Даяр кадрларыңызды 3–5 күндө трендге ылайык монтаждап беребиз."
+          : "✅ <strong>Вам идеально подходит тариф «Только монтаж»!</strong> Смонтируем ваши исходники за 3–5 дней.";
+      } else if (quizAnswers[1] === 'yes' && quizAnswers[3] === 'agree') {
+        recPackage = "Пакет 5–10 роликов";
+        msg = currentLang === 'kg'
+          ? "🔥 <strong>Долбооруңуз 100% тартууга даяр!</strong> Сизге артыкчылыктуу кезек жеткиликтүү. Офертага кол коюп же арыз калтырып күн брондосоңуз болот."
+          : "🔥 <strong>Ваш проект на 100% готов к съёмке!</strong> Вам доступно приоритетное бронирование. Подпишите оферту или оставьте заявку ниже.";
+      } else {
+        recPackage = "Пакет 5–10 роликов";
+        msg = currentLang === 'kg'
+          ? "💡 <strong>Сизге баштапкы консультация жана сыноочу тартуу сунушталат.</strong> Азыр номериңизди калтырып, жабык бааларды ачып көрүңүз."
+          : "💡 <strong>Рекомендуем начать с консультации и тестового ролика.</strong> Оставьте номер, чтобы открыть закрытый прайс.";
+      }
+
+      document.getElementById('service-select').value = recPackage;
+      document.getElementById('contract-service').value = recPackage;
+
+      box.className = "mt-6 p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400/40 text-xs sm:text-sm text-emerald-100 space-y-2.5";
+      box.innerHTML = `<div>${msg}</div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="openUnlockModal()" class="sfx-click px-3.5 py-2 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-xs">Баасын ачуу 🔒</button>
+          <a href="#legal-contract" class="sfx-click px-3.5 py-2 rounded-lg bg-white/15 text-white font-bold text-xs">Офертага кол коюу ✍️</a>
+        </div>`;
+      bindSoundEvents();
+    }
+
+    // ==========================================
+    // 6. ТИЛДЕР СӨЗДҮГҮ (KG / RU)
+    // ==========================================
+    const translations = {
+      kg: {
+        sound_on: "Үн",
+        nav_services: "Кызматтар",
+        nav_filter: "Иштөө эрежеси",
+        nav_tariffs: "Тарифтер",
+        nav_calc: "Калькулятор",
+        nav_legal: "Келишим / Оферта",
+        nav_legal_short: "Келишим ✍️",
+        nav_cta: "Бааларды ачуу",
+        hero_badge: "QUBIX CREATIVE AGENCY · БИШКЕК · РАСМИЙ ПРОДАКШН",
+        hero_title: 'Бизнесиңиз үчүн <span class="amber-text">сатуучу Reels</span> тартуу, монтаж жана расмий кызматташуу',
+        hero_subtitle: "Сценарийден баштап динамикалуу тартуу, харизмалуу спикерлер жана After Effects монтажына чейин. Бардык баалар жабык — телефон номериңизди калтырып прайсты ачыңыз же түз эле электрондук кол коюу менен келишим түзүңүз.",
+        hero_btn_primary: "Бардык сырдуу бааларды ачуу",
+        hero_btn_legal: "Офертага кол коюу (КР мыйзамы)",
+        stat_1_title: "50% алдын ала төлөм",
+        stat_1_desc: "Тартуу күнүн брондоо үчүн расмий кепилдик",
+        stat_2_title: "3–7 күндө даяр",
+        stat_2_desc: "2 айлампа акысыз оңдоо (правка) каралган",
+        stat_3_title: "Электрондук келишим",
+        stat_3_desc: "КР Граждандык кодексине ылайык онлайн кол коюу",
+        card_status: "Бишкек · Олуттуу бизнес долбоорлор үчүн",
+        hero_card_price_lbl: "Бардык пакеттердин баасы",
+        locked_tag: "Сырдуу 🔒",
+        unlock_short_btn: "Ачуу →",
+        services_kicker: "01 · Кызматтар",
+        services_title: "Толук циклдеги Reels продакшн",
+        services_sub: "Сиздин кеңсеңизде, дүкөнүңүздө, кофейняда же Бишкектеги ыңгайлуу локацияларда тартабыз. Локацияда жетиштүү табигый же ички жарык болушу шарт.",
+        srv_1_t: "Сценарий жана воронка",
+        srv_1_d: "Алгачкы 3 секундда көңүл бурган хуктарды жана кардарды сатып алууга түрткөн сценарийлерди жазабыз.",
+        srv_2_t: "Локацияда тартуу",
+        srv_2_d: "Сиздин локациянын табигый же ички жарыгында динамикалуу ракурстар менен жогорку сапатта тартуу (жарык жабдуулары кардар тараптан).",
+        srv_3_t: "After Effects монтаж",
+        srv_3_d: "Динамикалуу кесүүлөр, анимацияланган субтитрлер, моушн-графика жана саунд-дизайн.",
+        srv_4_t: "Харизмалуу спикерлер",
+        srv_4_d: "Эгер өзүңүз кадрга чыккыңыз келбесе, биздин кесипкөй актёрлор продуктуңузду ишенимдүү сунуштап берет.",
+        price_lbl: "Баасы:",
+        secret_word: "Сырдуу 🔒",
+        filter_kicker: "02 · Ачык-айкындык жана тартип",
+        filter_title: "Биз кимдер менен иштешебиз жана иш эрежелери",
+        filter_sub: "Сиздин да, биздин да убактыбызды баалайбыз. Кызматташууну баштаардан мурун төмөнкү 4 негизги шарт менен таанышып, 15 секунддук экспресс-тесттен өтүңүз.",
+        rules_badge: "⚖️ QUBIX Кызматташуу Стандарты",
+        rules_card_title: "Тартиптүү продакшн — так жыйынтык",
+        rule_1_t: "50% алдын ала төлөм (предоплата)",
+        rule_1_d: "Тартуу күнү жана команданын убактысы 50% алдын ала төлөмдөн кийин гана бекитилет. Калган 50% даяр монтаж тапшырылар алдында төлөнөт.",
+        rule_2_t: "Локациядагы жарык шарты",
+        rule_2_d: "Азырынча жарык жабдууларын алып барбайбыз. Тартуу өтүүчү кеңседе, дүкөндө же кофейняда жетиштүү жарык же терезеден түшкөн табигый жарык болушу зарыл.",
+        rule_3_t: "2 айлампа акысыз оңдоо (правка)",
+        rule_3_d: "Бекитилген сценарийдин алкагында 2 жолу акысыз оңдоо киргизилет. Сценарийден тышкары жаңы идеялар өзүнчө эсептелет.",
+        rule_4_t: "Съёмканы жылдыруу тартиби",
+        rule_4_d: "Тартуу күнүн 24 саат мурун эскертүү менен 1 жолу акысыз жылдырууга болот. 24 сааттан аз убакыт калганда жокко чыгарылса, задаток кайтарылбайт.",
+        quiz_badge: "🎯 Экспресс-тест · Долбоордун даярдыгы",
+        quiz_title: "Долбооруңуз тартууга даярбы?",
+        quiz_desc: "3 суроого жооп берип, сизге эң ылайыктуу тарифти жана даярдык деңгээлиңизди аныктаңыз:",
+        q1_label: "1. Бизнесиңиздин максаты жана бюджети такталганбы?",
+        q1_opt1: "✅ Ооба, сатууну өстүрүүгө даярбыз",
+        q1_opt2: "👀 Азырынча бааларды гана карап жатам",
+        q2_label: "2. Тартуу өтүүчү локацияда жетиштүү жарык барбы?",
+        q2_opt1: "☀️ Ооба, жарык локациябыз бар",
+        q2_opt2: "🎞️ Даяр видеолор бар, монтаж гана керек",
+        q3_label: "3. 50% алдын ала төлөм жана келишим менен иштөөгө макулсузбу?",
+        q3_opt1: "🤝 Ооба, расмий келишим менен иштейбиз",
+        q3_opt2: "💬 Алгач менеджер менен кеңешүү керек",
+        quiz_placeholder: "Жогорудагы 3 пунктту тандасаңыз, жеке рекомендация чыгат.",
+        tariffs_kicker: "03 · Тарифтер",
+        tariffs_title: "Кызматташуу пакеттери",
+        tariffs_locked_hint: "Бардык баалар жабык — ачуу үчүн номериңизди калтырыңыз",
+        tariffs_unlocked_hint: "Бардык баалар ачылды! Төмөндө таанышып чыгыңыз",
+        t1_tag: "Баштапкы",
+        t1_name: "Монтаж гана",
+        per_reel: "/ 1 ролик",
+        secret_pill: "Сырдуу баа",
+        t1_f1: "Сиздин кадрларыңызды профессионалдуу монтаждоо",
+        t1_f2: "Субтитр, түс коррекция жана динамикалык музыка",
+        t1_f3: "2 айлампа акысыз оңдоо (правка)",
+        btn_unlock_tariff: "Баасын ачуу жана тандоо",
+        btn_select_unlocked: "Ушул тарифти тандоо",
+        popular_badge: "Популярдуу тандоо",
+        t2_tag: "Толук тартуу",
+        t2_name: "Пакет 5–10 роликов",
+        per_package: "/ пакет (көлөмүнө жараша)",
+        t2_f1: "5–10 сатуучу сценарий иштеп чыгуу",
+        t2_f2: "Локацияда тартуу + биздин спикер",
+        t2_f3: "After Effects графика жана монтаж",
+        t2_f4: "5–7 күндүн ичинде толук даяр болот",
+        t3_tag: "Максималдуу",
+        t3_name: "Пакет Полный Reels",
+        t3_promo_sub: "Жаңы кардарларга сыноо баасы: 2 500 сом / ролик",
+        t3_f1: "Айлык контент-стратегия жана нишаны талдоо",
+        t3_f2: "15–30 ролик (тартуу + спикер + монтаж)",
+        t3_f3: "Жеке продюсер жана расмий келишимдик тейлөө",
+        calc_kicker: "04 · Калькулятор",
+        calc_title: "Өз пакетиңизди эсептеңиз",
+        calc_count_lbl: "Роликтердин саны:",
+        calc_opt_shoot: "Оператордук тартуу",
+        calc_opt_speaker: "Биздин спикер / актёр",
+        calc_est_lbl: "Болжолдуу баасы",
+        calc_unlock_pill: "Номериңизди жазып ачыңыз",
+        calc_cta_btn: "Эсепти ачуу жана буйрутма берүү",
+        legal_badge: "КР Граждандык кодекси (396–398-бер.) · «Электрондук кол тамга жөнүндө» КР Мыйзамы",
+        legal_title: "Расмий Публикалык Оферта жана Электрондук Кол Коюу",
+        legal_subtitle: "Олуттуу кызматташууну баштоо үчүн төмөнкү келишим шарттары менен таанышып, электрондук кол тамгаңызды коюңуз. Кол коюлган келишим юридикалык күчкө ээ болуп, дароо WhatsApp (+996 507 229 419) аркылуу тастыкталат.",
+        doc_header_tag: "ДОКУМЕНТ № QBX-OFFER-2026",
+        doc_title: "Видеопродакшн кызматтарын көрсөтүү боюнча Публикалык Оферта",
+        sign_box_title: "Электрондук кол коюу (Акцепт)",
+        sign_box_sub: "Төмөнкү маалыматтарды толтуруп, манжаңыз же чычкан (мышь) менен кол тамгаңызды коюңуз — кол тамгаңыз түшүрүлгөн расмий сертификат (PNG) дароо даярдалып, WhatsApp'ка жөнөтүлөт:",
+        sign_lbl_fio: "Аты-жөнүңүз / ЖИ / ЖЧК *",
+        sign_lbl_phone: "Телефон номериңиз *",
+        sign_lbl_pkg: "Тандалган пакет *",
+        sign_lbl_inn: "ИНН же Паспорт № (милдеттүү эмес)",
+        sign_canvas_lbl: "✍️ Бул жерге кол коюңуз (манжа же мышь менен):",
+        sign_clear_btn: "Тазалоо ↺",
+        sign_placeholder: "Кол тамгаңызды ушул талаага чийиңиз...",
+        sign_checkbox_text: "Мен Публикалык Офертанын бардык шарттары (50% алдын ала төлөм, локациядагы жарык шарты, 2 айлампа оңдоо) менен тааныштым, КР «Электрондук кол тамга жөнүндө» мыйзамына ылайык кызматташууга макулмун жана жеке маалыматтарымды иштетүүгө уруксат берем.",
+        sign_submit_btn: "✍️ Келишимге кол коюу жана WhatsApp'ка жөнөтүү",
+        cert_badge: "✅ КОЛ ТАМГА МЕНЕН СЕРТИФИКАТ ДАЯРДАЛДЫ",
+        cert_attach_guide: "<strong>📎 Маанилүү кадам:</strong> Кол тамгаңыз түшүрүлгөн сертификат сүрөтү (PNG) түзмөгүңүзгө жүктөлдү жана буферге көчүрүлдү! Ачылган WhatsApp чатына кирип, сүрөттү <strong>«Вставить» (Ctrl+V)</strong> же <strong>скрепка (📎)</strong> аркылуу текстке кошуп жөнөтүп коюңуз.",
+        cert_wa_btn: "📲 WhatsApp'ты ачуу (+996 507 229 419) →",
+        cert_copy_img_btn: "📋 Сүрөттү буферге көчүрүү",
+        cert_download_btn: "⬇️ Сүрөттү кайра жүктөө (PNG)",
+        order_title_prefix: "Арыз —",
+        order_title_accent: "1 басуу",
+        order_subtitle: "Байланышыңызды калтырыңыз — бардык сырдуу баалар дароо ачылат жана арызыңыз түз WhatsApp (+996 507 229 419) номерине жиберилет.",
+        form_card_title: "Заказ берүү",
+        label_service: "Кызмат",
+        opt_pkg_5_10: "Пакет 5–10 роликов (Баасы сырдуу 🔒)",
+        opt_edit_only: "Монтаж гана (Баасы сырдуу 🔒)",
+        opt_full_reels: "Пакет Полный Reels (Баасы сырдуу 🔒)",
+        label_name: "Атыңыз *",
+        label_phone: "Телефон номериңиз *",
+        label_niche: "Бизнес ниши",
+        label_comment: "Комментарий (милдеттүү эмес)",
+        btn_submit_unlock: "Жөнөтүү, бааларды ачуу жана WhatsApp'ка өтүү",
+        promo_card_title: "Пакет Полный Reels: жаңы кардарлар үчүн атайын баа",
+        promo_card_desc: "Биринчи сыноо тартууга же толук пакетке жабык арзандатуу каралган.",
+        promo_unlocked_label: "Атайын сунуш ачылды!",
+        promo_unlocked_sub: "1 сыноочу Reels (сценарий + тартуу + монтаж)",
+        badge_line_1: "СЫРДУУ БААСЫ",
+        promo_bottom_hint: "Баасын жана арзандатууну ачуу үчүн сол жактагы формага телефон номериңизди жазыңыз.",
+        promo_bottom_unlocked: "Номериңиз кабыл алынды! Сайттагы бардык баалар толук ачылды.",
+        wa_quick_link: "Же WhatsApp (+996 507 229 419) аркылуу түз жазуу →",
+        footer_note: "Бизнес үчүн Reels тартуу, монтаж жана расмий электрондук келишим",
+        modal_title: "Бардык бааларды ачуу",
+        modal_desc: "Телефон номериңизди жазыңыз — сайттагы бардык пакеттердин, кызматтардын жана калькулятордун баалары ошол замат ачылат.",
+        modal_btn: "Бааларды азыр ачуу 🔓"
+      },
+      ru: {
+        sound_on: "Звук",
+        nav_services: "Услуги",
+        nav_filter: "Правила работы",
+        nav_tariffs: "Тарифы",
+        nav_calc: "Калькулятор",
+        nav_legal: "Договор / Оферта",
+        nav_legal_short: "Договор ✍️",
+        nav_cta: "Открыть цены",
+        hero_badge: "QUBIX CREATIVE AGENCY · БИШКЕК · ОФИЦИАЛЬНЫЙ ПРОДАКШН",
+        hero_title: 'Продающий <span class="amber-text">Reels продакшн</span>, монтаж и официальное сотрудничество',
+        hero_subtitle: "От сценариев до динамичной съёмки, харизматичных спикеров и монтажа уровня After Effects. Все цены скрыты — оставьте номер телефона, чтобы открыть прайс, или подпишите договор электронной подписью онлайн.",
+        hero_btn_primary: "Открыть все секретные цены",
+        hero_btn_legal: "Подписать оферту (Закон КР)",
+        stat_1_title: "50% предоплата",
+        stat_1_desc: "Официальная бронь даты съёмки и работы команды",
+        stat_2_title: "Готово за 3–7 дней",
+        stat_2_desc: "Включены 2 круга бесплатных правок по ТЗ",
+        stat_3_title: "Электронный договор",
+        stat_3_desc: "Онлайн-акцепт согласно Гражданскому кодексу КР",
+        card_status: "Бишкек · Для серьёзных бизнес-проектов",
+        hero_card_price_lbl: "Стоимость всех пакетов",
+        locked_tag: "Секретно 🔒",
+        unlock_short_btn: "Открыть →",
+        services_kicker: "01 · Услуги",
+        services_title: "Reels продакшн полного цикла",
+        services_sub: "Снимаем в вашем офисе, магазине, кофейне или на локациях Бишкека. На локации должно быть достаточное естественное или внутреннее освещение.",
+        srv_1_t: "Сценарии и воронка",
+        srv_1_d: "Пишем цепляющие хуки с первых 3 секунд и сценарии, которые конвертируют просмотры в заявки.",
+        srv_2_t: "Съёмка на локации",
+        srv_2_d: "Динамичная съёмка в естественном или внутреннем освещении вашей локации (световое оборудование мы пока не привозим).",
+        srv_3_t: "After Effects монтаж",
+        srv_3_d: "Динамичные склейки, анимированные субтитры, моушн-графика и саунд-дизайн.",
+        srv_4_t: "Харизматичные спикеры",
+        srv_4_d: "Если не хотите сниматься сами, наши актёры уверенно презентуют ваш продукт в кадре.",
+        price_lbl: "Цена:",
+        secret_word: "Секретно 🔒",
+        filter_kicker: "02 · Прозрачность и дисциплина",
+        filter_title: "С кем мы работаем и правила сотрудничества",
+        filter_sub: "Мы ценим ваше и своё время. Перед началом работы ознакомьтесь с 4 базовыми условиями и пройдите 15-секундный экспресс-тест готовности проекта.",
+        rules_badge: "⚖️ Стандарт сотрудничества QUBIX",
+        rules_card_title: "Чёткий регламент — сильный результат",
+        rule_1_t: "50% предоплата для старта",
+        rule_1_d: "Дата съёмки и работа сценариста бронируются после внесения 50% предоплаты. Остаток 50% оплачивается перед передачей финальных файлов.",
+        rule_2_t: "Требование к свету на локации",
+        rule_2_d: "Световое оборудование мы пока не вывозим. В вашем офисе, магазине или кофейне должно быть хорошее внутреннее или естественное освещение от окон.",
+        rule_3_t: "2 круга бесплатных правок",
+        rule_3_d: "В рамках утверждённого сценария вносим до 2 кругов правок бесплатно. Изменения вне ТЗ оплачиваются отдельно.",
+        rule_4_t: "Перенос и отмена съёмки",
+        rule_4_d: "Бесплатный перенос возможен 1 раз при уведомлении минимум за 24 часа. При отмене менее чем за 24 часа задаток не возвращается.",
+        quiz_badge: "🎯 Экспресс-тест · Готовность проекта",
+        quiz_title: "Готов ли ваш проект к съёмке?",
+        quiz_desc: "Ответьте на 3 вопроса, чтобы подобрать оптимальный формат работы:",
+        q1_label: "1. Определены ли цели бизнеса и бюджет на контент?",
+        q1_opt1: "✅ Да, готовы запускать и масштабировать продажи",
+        q1_opt2: "👀 Пока просто прицениваюсь",
+        q2_label: "2. Есть ли на вашей локации достаточное освещение?",
+        q2_opt1: "☀️ Да, у нас светлая локация",
+        q2_opt2: "🎞️ Есть свои исходники, нужен только монтаж",
+        q3_label: "3. Готовы работать по договору с 50% предоплатой?",
+        q3_opt1: "🤝 Да, работаем официально по договору",
+        q3_opt2: "💬 Сначала нужна консультация менеджера",
+        quiz_placeholder: "Выберите все 3 пункта выше, чтобы получить рекомендацию.",
+        tariffs_kicker: "03 · Тарифы",
+        tariffs_title: "Пакеты сотрудничества",
+        tariffs_locked_hint: "Все цены скрыты — оставьте номер, чтобы открыть прайс",
+        tariffs_unlocked_hint: "Все цены открыты! Выбирайте подходящий тариф",
+        t1_tag: "Базовый",
+        t1_name: "Только монтаж",
+        per_reel: "/ 1 ролик",
+        secret_pill: "Секретная цена",
+        t1_f1: "Профессиональный монтаж ваших исходников",
+        t1_f2: "Субтитры, цветокоррекция и динамичная музыка",
+        t1_f3: "2 круга бесплатных правок по ТЗ",
+        btn_unlock_tariff: "Открыть цену и выбрать",
+        btn_select_unlocked: "Выбрать этот тариф",
+        popular_badge: "Популярный выбор",
+        t2_tag: "Под ключ",
+        t2_name: "Пакет 5–10 роликов",
+        per_package: "/ пакет (зависит от объёма)",
+        t2_f1: "Разработка 5–10 продающих сценариев",
+        t2_f2: "Съёмка на локации + наш спикер",
+        t2_f3: "Графика и монтаж уровня After Effects",
+        t2_f4: "Полная готовность за 5–7 рабочих дней",
+        t3_tag: "Максимум",
+        t3_name: "Пакет Полный Reels",
+        t3_promo_sub: "Тестовая цена для новых клиентов: 2 500 сом / ролик",
+        t3_f1: "Контент-стратегия и разбор ниши на месяц",
+        t3_f2: "15–30 роликов (съёмка + спикер + монтаж)",
+        t3_f3: "Личный продюсер и договорное сопровождение",
+        calc_kicker: "04 · Калькулятор",
+        calc_title: "Рассчитайте свой пакет",
+        calc_count_lbl: "Количество роликов:",
+        calc_opt_shoot: "Операторская съёмка",
+        calc_opt_speaker: "Наш спикер / актёр",
+        calc_est_lbl: "Ориентировочная стоимость",
+        calc_unlock_pill: "Введите номер, чтобы открыть",
+        calc_cta_btn: "Открыть расчёт и оставить заявку",
+        legal_badge: "ГК КР (ст. 396–398) · Закон КР «Об электронной подписи»",
+        legal_title: "Публичная Оферта и Электронная Подпись",
+        legal_subtitle: "Для официального старта сотрудничества ознакомьтесь с условиями договора и поставьте электронную подпись. Подписанный документ имеет юридическую силу и отправляется в WhatsApp (+996 507 229 419).",
+        doc_header_tag: "ДОКУМЕНТ № QBX-OFFER-2026",
+        doc_title: "Публичная оферта на оказание услуг видеопродакшна",
+        sign_box_title: "Электронная подпись (Акцепт)",
+        sign_box_sub: "Заполните реквизиты и нарисуйте подпись пальцем или мышью — официальный сертификат с вашей подписью (PNG) сразу сформируется для отправки в WhatsApp:",
+        sign_lbl_fio: "ФИО / ИП / ОсОО *",
+        sign_lbl_phone: "Ваш номер телефона *",
+        sign_lbl_pkg: "Выбранный пакет *",
+        sign_lbl_inn: "ИНН или № паспорта (необязательно)",
+        sign_canvas_lbl: "✍️ Поставьте подпись здесь (пальцем или мышью):",
+        sign_clear_btn: "Очистить ↺",
+        sign_placeholder: "Нарисуйте вашу подпись в этом поле...",
+        sign_checkbox_text: "Я ознакомлен(а) с условиями Публичной Оферты (50% предоплата, наличие освещения на локации, 2 круга правок), принимаю акцепт согласно Закону КР «Об электронной подписи» и даю согласие на обработку персональных данных.",
+        sign_submit_btn: "✍️ Подписать договор и отправить в WhatsApp",
+        cert_badge: "✅ СЕРТИФИКАТ С ПОДПИСЬЮ СФОРМИРОВАН",
+        cert_attach_guide: "<strong>📎 Важный шаг:</strong> Сертификат с вашей подписью (PNG) скачан на устройство и скопирован в буфер обмена! В открывшемся чате WhatsApp нажмите <strong>«Вставить» (Ctrl+V)</strong> или прикрепите файл через <strong>скрепку (📎)</strong>.",
+        cert_wa_btn: "📲 Открыть WhatsApp (+996 507 229 419) →",
+        cert_copy_img_btn: "📋 Скопировать фото в буфер",
+        cert_download_btn: "⬇️ Скачать PNG повторно",
+        order_title_prefix: "Заявка в",
+        order_title_accent: "1 клик",
+        order_subtitle: "Оставьте контакты — все секретные цены откроются мгновенно, а заявка отправится в WhatsApp (+996 507 229 419).",
+        form_card_title: "Оформить заказ",
+        label_service: "Услуга",
+        opt_pkg_5_10: "Пакет 5–10 роликов (Цена скрыта 🔒)",
+        opt_edit_only: "Только монтаж (Цена скрыта 🔒)",
+        opt_full_reels: "Пакет Полный Reels (Цена скрыта 🔒)",
+        label_name: "Ваше имя *",
+        label_phone: "Ваш номер телефона *",
+        label_niche: "Бизнес ниша",
+        label_comment: "Комментарий (необязательно)",
+        btn_submit_unlock: "Отправить, открыть цены и перейти в WhatsApp",
+        promo_card_title: "Пакет Полный Reels: спеццена для новых клиентов",
+        promo_card_desc: "Для первого тестового ролика или полного пакета действует закрытая скидка.",
+        promo_unlocked_label: "Спеццена открыта!",
+        promo_unlocked_sub: "1 тестовый Reels (сценарий + съёмка + монтаж)",
+        badge_line_1: "СЕКРЕТНАЯ ЦЕНА",
+        promo_bottom_hint: "Чтобы открыть цену и скидку, укажите ваш номер телефона в форме слева.",
+        promo_bottom_unlocked: "Ваш номер принят! Все цены на сайте полностью открыты.",
+        wa_quick_link: "Или написать напрямую в WhatsApp (+996 507 229 419) →",
+        footer_note: "Съёмка Reels, монтаж и официальный электронный договор для бизнеса",
+        modal_title: "Открыть все цены",
+        modal_desc: "Укажите ваш номер телефона — все цены в тарифах, услугах и калькуляторе откроются мгновенно.",
+        modal_btn: "Открыть цены сейчас 🔓"
+      }
+    };
+
+    const legalFullTexts = {
+      kg: `<p><strong class="text-white">1. Жалпы жоболор:</strong> Бул документ «QUBIX Creative Agency» (мындан ары — «Аткаруучу») тарабынан Кыргыз Республикасынын Граждандык кодексинин 396–398-беренелерине ылайык жарыяланган расмий публикалык оферта болуп саналат. Бул келишимге электрондук кол тамга коюу (акцепт) «Электрондук кол тамга жөнүндө» КР Мыйзамына ылайык кагаз жүзүндөгү кол тамгага теңештирилет.</p>
+           <p><strong class="text-white">2. Келишимдин предмети:</strong> Аткаруучу Заказчынын тапшырмасы боюнча Reels / кыска вертикалдуу видеороликтердин сценарийин түзүү, локацияда видео тартуу, монтаждоо жана графикалык жасалгалоо кызматтарын көрсөтөт, ал эми Заказчы кызмат акысын өз убагында төлөөгө милдеттенет.</p>
+           <p><strong class="text-white">3. Эсептешүү тартиби жана алдын ала төлөм:</strong> Тартуу күнүн брондоо жана сценарий жазууну баштоо үчүн Заказчы бекитилген пакеттин <span class="text-amber-300 font-semibold">50% өлчөмүндө алдын ала төлөм (задаток)</span> жүргүзөт. Калган 50% даяр видеолордун водяной белгиси (watermark) бар превьюсу бекитилгенден кийин, оригинал файлдарды алуудан мурун төлөнөт.</p>
+           <p><strong class="text-white">4. Тартуу шарттары жана жарык боюнча милдеттенме:</strong> Видео тартуу Бишкек шаарынын аймагында Заказчынын кеңсесинде, дүкөнүндө, кофейнясында же макулдашылган локацияда өткөрүлөт. <span class="text-amber-300 font-semibold">Заказчы тартуу локациясында жетиштүү табигый же ички жарык болушун камсыздайт</span> (Аткаруучу тарабынан кошумча жарык жабдуулары алынып барылбайт).</p>
+           <p><strong class="text-white">5. Мөөнөттөр жана оңдоолор (правкалар):</strong> Даяр роликтер тартуу аяктаган күндөн тартып 3–7 жумушчу күндүн ичинде тапшырылат. Бекитилген ТЗнын (техникалык тапшырманын) алкагында <span class="text-white font-semibold">2 айлампа акысыз оңдоо</span> каралган. ТЗдан тышкары кошумча өзгөртүүлөр өзүнчө тариф боюнча төлөнөт.</p>
+           <p><strong class="text-white">6. Съёмканы жылдыруу жана жокко чыгаруу:</strong> Заказчы тартуу күнүн белгиленген убакыттан кеминде 24 саат мурун эскертүү менен 1 жолу акысыз жылдырууга укуктуу. Эгер Заказчы тарабынан 24 сааттан аз убакыт калганда тартуу жокко чыгарылса, команданын брондолгон убактысы үчүн төлөнгөн 50% задаток кайтарылбайт.</p>
+           <p><strong class="text-white">7. Жеке маалыматтарды коргоо:</strong> Заказчы өзүнүн аты-жөнүн, телефон номерин жана реквизиттерин «Жеке мүнөздөгү маалымат жөнүндө» КР Мыйзамына ылайык келишим түзүү жана байланышуу максатында иштетүүгө макулдук берет.</p>`,
+      ru: `<p><strong class="text-white">1. Общие положения:</strong> Настоящий документ является официальной публичной офертой «QUBIX Creative Agency» (далее — «Исполнитель») в соответствии со статьями 396–398 Гражданского кодекса Кыргызской Республики. Подписание настоящего договора электронной подписью (акцепт) приравнивается к собственноручной подписи согласно Закону КР «Об электронной подписи».</p>
+           <p><strong class="text-white">2. Предмет договора:</strong> Исполнитель обязуется по заданию Заказчика оказать услуги по разработке сценариев, видеосъёмке на локации и монтажу вертикальных видеороликов (Reels), а Заказчик обязуется принять и оплатить услуги.</p>
+           <p><strong class="text-white">3. Порядок расчётов и предоплата:</strong> Для бронирования даты съёмки и старта работы над сценариями Заказчик вносит <span class="text-amber-300 font-semibold">предоплату (задаток) в размере 50%</span> от стоимости выбранного пакета. Оставшиеся 50% оплачиваются после утверждения превью готового монтажа с водяным знаком до передачи исходных файлов без водяного знака.</p>
+           <p><strong class="text-white">4. Условия съёмки и освещения:</strong> Съёмки проводятся в г. Бишкек на локации Заказчика (офис, магазин, кофейня или согласованная площадка). <span class="text-amber-300 font-semibold">Заказчик обеспечивает достаточное естественное или внутреннее освещение на локации</span>, так как студийный свет Исполнителем пока не вывозится.</p>
+           <p><strong class="text-white">5. Сроки и правки:</strong> Срок монтажа составляет 3–7 рабочих дней со дня проведения съёмки. В рамках утверждённого ТЗ включены <span class="text-white font-semibold">2 круга бесплатных правок</span>. Дополнительные правки вне ТЗ оплачиваются отдельно.</p>
+           <p><strong class="text-white">6. Перенос и отмена съёмки:</strong> Заказчик вправе 1 раз бесплатно перенести дату съёмки, уведомив Исполнителя не менее чем за 24 часа. При отмене съёмки менее чем за 24 часа предоплата в размере 50% удерживается в счёт компенсации забронированного времени команды.</p>
+           <p><strong class="text-white">7. Персональные данные:</strong> Заказчик даёт согласие на обработку своих персональных данных (ФИО, номер телефона, ИНН) в соответствии с Законом КР «Об информации персонального характера» в целях исполнения настоящего договора.</p>`
+    };
+
+    let currentLang = 'kg';
+    let pricesUnlocked = false;
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const dict = translations[lang];
+
+      const btnRu = document.getElementById('btn-ru');
+      const btnKg = document.getElementById('btn-kg');
+      if (lang === 'ru') {
+        btnRu.className = 'sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 shadow-sm';
+        btnKg.className = 'sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all text-slate-300 hover:text-white';
+      } else {
+        btnKg.className = 'sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 shadow-sm';
+        btnRu.className = 'sfx-hover px-2 py-1 text-xs font-bold rounded-lg transition-all text-slate-300 hover:text-white';
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+
+      const legalBody = document.getElementById('legal-document-body');
+      if (legalBody) legalBody.innerHTML = legalFullTexts[lang];
+
+      const soundLabel = document.getElementById('sound-label');
+      if (soundLabel) {
+        soundLabel.textContent = SoundEngine.enabled
+          ? (lang === 'kg' ? 'Үн' : 'Звук')
+          : (lang === 'kg' ? 'Өчүк' : 'Выкл');
+      }
+
+      updateCalculator(false);
+      if (pricesUnlocked) applyUnlockedVisuals();
+      SoundEngine.playClick();
+    }
+
+    // ==========================================
+    // 7. СЫРДУУ БААЛАРДЫ АЧУУ ЖАНА ТАРИФТЕР ЛОГИКАСЫ
+    // ==========================================
+    function openUnlockModal() {
+      const modal = document.getElementById('unlock-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const phoneInput = document.getElementById('modal-phone');
+      if (phoneInput) setTimeout(() => phoneInput.focus(), 80);
+    }
+
+    function closeUnlockModal() {
+      const modal = document.getElementById('unlock-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function applyUnlockedVisuals() {
+      document.querySelectorAll('.secret-price-mask').forEach(el => {
+        el.classList.add('unlocked');
+      });
+      document.querySelectorAll('.secret-overlay, .secret-badge-inline').forEach(el => {
+        el.style.display = 'none';
+      });
+
+      const promoBadge = document.getElementById('promo-secret-badge');
+      if (promoBadge) promoBadge.style.display = 'none';
+
+      const promoHint = document.getElementById('promo-bottom-hint');
+      if (promoHint) {
+        promoHint.textContent = translations[currentLang].promo_bottom_unlocked;
+        promoHint.classList.add('text-emerald-300', 'font-semibold');
+      }
+
+      const lockIcon = document.getElementById('global-lock-icon');
+      const lockText = document.getElementById('global-lock-text');
+      const lockBanner = document.getElementById('global-lock-banner');
+      if (lockIcon) lockIcon.textContent = '🔓';
+      if (lockText) lockText.textContent = translations[currentLang].tariffs_unlocked_hint;
+      if (lockBanner) {
+        lockBanner.classList.remove('bg-blue-500/15', 'border-blue-500/40', 'text-blue-100');
+        lockBanner.classList.add('bg-emerald-500/15', 'border-emerald-500/40', 'text-emerald-200');
+      }
+
+      document.querySelectorAll('.tariff-action-btn').forEach(btn => {
+        btn.textContent = translations[currentLang].btn_select_unlocked;
+      });
+    }
+
+    function unlockAllPricesGlobally(phone, name, playSfx = true) {
+      pricesUnlocked = true;
+      applyUnlockedVisuals();
+
+      if (playSfx) SoundEngine.playUnlockChord();
+
+      if (phone) {
+        ['client-phone', 'modal-phone', 'contract-client-phone'].forEach(id => {
+          const inp = document.getElementById(id);
+          if (inp && !inp.value.trim()) inp.value = phone;
+        });
+        try {
+          localStorage.setItem('qubix_prices_unlocked', 'true');
+          localStorage.setItem('qubix_user_phone', phone);
+        } catch (e) {}
+      }
+
+      if (name) {
+        ['client-name', 'modal-name', 'contract-client-name'].forEach(id => {
+          const inp = document.getElementById(id);
+          if (inp && !inp.value.trim()) inp.value = name;
+        });
+      }
+    }
+
+    function handleTariffAction(tariffName) {
+      const selectEl = document.getElementById('service-select');
+      const contractSelect = document.getElementById('contract-service');
+      if (selectEl) selectEl.value = tariffName;
+      if (contractSelect) contractSelect.value = tariffName;
+
+      if (!pricesUnlocked) {
+        openUnlockModal();
+      } else {
+        const orderSec = document.getElementById('order-section');
+        if (orderSec) orderSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ==========================================
+    // 8. ИНТЕРАКТИВДҮҮ КАЛЬКУЛЯТОР
+    // ==========================================
+    function updateCalculator(playTick = false) {
+      const slider = document.getElementById('calc-slider');
+      const shootCb = document.getElementById('opt-shooting');
+      const speakerCb = document.getElementById('opt-speaker');
+      const countDisp = document.getElementById('calc-count-display');
+      const priceOut = document.getElementById('calc-price-output');
+
+      if (!slider || !countDisp || !priceOut) return;
+
+      const count = parseInt(slider.value, 10) || 1;
+      const hasShoot = shootCb ? shootCb.checked : true;
+      const hasSpeaker = speakerCb ? speakerCb.checked : true;
+
+      let perUnit = 900; // Базалык монтаж
+      if (hasShoot) perUnit += 900;
+      if (hasSpeaker) perUnit += 500;
+
+      // Көлөмү көп болсо арзандатуу
+      if (count >= 10) perUnit = Math.round(perUnit * 0.9);
+      else if (count >= 5) perUnit = Math.round(perUnit * 0.95);
+
+      const total = count * perUnit;
+      const formattedTotal = total.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+
+      countDisp.textContent = currentLang === 'kg' ? `${count} ролик` : `${count} роликов`;
+      priceOut.textContent = `${formattedTotal} сом`;
+
+      if (playTick) SoundEngine.playTick();
+    }
+
+    function applyCalculatorToForm() {
+      const slider = document.getElementById('calc-slider');
+      const shootCb = document.getElementById('opt-shooting');
+      const speakerCb = document.getElementById('opt-speaker');
+      const commentEl = document.getElementById('client-comment');
+
+      const count = slider ? slider.value : 8;
+      const parts = [`${count} ролик`];
+      if (shootCb && shootCb.checked) parts.push(currentLang === 'kg' ? '+ тартуу' : '+ съёмка');
+      if (speakerCb && speakerCb.checked) parts.push(currentLang === 'kg' ? '+ спикер' : '+ спикер');
+
+      if (commentEl) {
+        commentEl.value = `Калькулятор: ${parts.join(' ')}`;
+      }
+
+      if (!pricesUnlocked) {
+        openUnlockModal();
+      } else {
+        const orderSec = document.getElementById('order-section');
+        if (orderSec) orderSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ==========================================
+    // 9. СЕРТИФИКАТ PNG ГЕНЕРАТОРУ ЖАНА WHATSAPP'КА (996507229419) ЖӨНӨТҮҮ
+    // ==========================================
+    let lastGeneratedCertBlob = null;
+
+    function computeVerificationHash(rawStr) {
+      let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+      for (let i = 0; i < rawStr.length; i++) {
+        const ch = rawStr.charCodeAt(i);
+        h1 = Math.imul(h1 ^ ch, 2654435761);
+        h2 = Math.imul(h2 ^ ch, 1597334677);
+      }
+      h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+      h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+      return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(16).toUpperCase().padStart(12, '0');
+    }
+
+    function generateCertificatePNG(details) {
+      return new Promise((resolve) => {
+        const certCanvas = document.createElement('canvas');
+        certCanvas.width = 1080;
+        certCanvas.height = 760;
+        const ctx = certCanvas.getContext('2d');
+
+        // Премиум фон
+        const bgGrad = ctx.createLinearGradient(0, 0, 1080, 760);
+        bgGrad.addColorStop(0, '#0B101B');
+        bgGrad.addColorStop(0.5, '#111827');
+        bgGrad.addColorStop(1, '#0F172A');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, 1080, 760);
+
+        // Алтын рамка
+        ctx.strokeStyle = '#F59E0B';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(24, 24, 1032, 712);
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(36, 36, 1008, 688);
+
+        // Жогорку тилке
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '900 36px Montserrat, Inter, sans-serif';
+        ctx.fillText('QUBIX', 64, 92);
+
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = '600 13px Inter, sans-serif';
+        ctx.fillText('CREATIVE AGENCY · БИШКЕК', 64, 114);
+
+        // Диагоналдык жарык сызык
+        ctx.strokeStyle = '#F59E0B';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(215, 118);
+        ctx.lineTo(275, 58);
+        ctx.stroke();
+
+        // Оң жак статус бейджи
+        ctx.fillStyle = 'rgba(16, 185, 129, 0.18)';
+        ctx.fillRect(670, 56, 346, 56);
+        ctx.strokeStyle = '#34D399';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(670, 56, 346, 56);
+
+        ctx.fillStyle = '#34D399';
+        ctx.font = '800 14px Inter, sans-serif';
+        ctx.fillText('✓ ЭЛЕКТРОНДУК АКЦЕПТ (ГК КР ст. 396-398)', 688, 82);
+        ctx.fillStyle = '#E2E8F0';
+        ctx.font = '600 13px Inter, sans-serif';
+        ctx.fillText(`Келишим № ${details.contractId}`, 688, 102);
+
+        // Аталышы
+        ctx.fillStyle = '#F8FAFC';
+        ctx.font = '800 24px Inter, sans-serif';
+        ctx.fillText('ПУБЛИКАЛЫК ОФЕРТАГА КОЛ КОЮУ СЕРТИФИКАТЫ', 64, 172);
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
+        ctx.beginPath();
+        ctx.moveTo(64, 192);
+        ctx.lineTo(1016, 192);
+        ctx.stroke();
+
+        // Реквизиттер
+        const rows = [
+          ['Заказчы (ФИО / Компания):', details.clientName],
+          ['Байланыш телефону:', details.phone],
+          ['ИНН / ID Паспорт:', details.inn || 'Көрсөтүлгөн жок'],
+          ['Тандалган кызмат / пакет:', details.service],
+          ['Аткаруучу:', 'QUBIX Creative Agency (WhatsApp: +996 507 229 419)'],
+          ['Кол коюлган убакыт:', `${details.timestamp} (Бишкек, +06)`],
+          ['Текшерүү хеши (SHA-ID):', details.hash]
+        ];
+
+        let yPos = 232;
+        rows.forEach(([label, val]) => {
+          ctx.fillStyle = '#94A3B8';
+          ctx.font = '500 16px Inter, sans-serif';
+          ctx.fillText(label, 64, yPos);
+
+          ctx.fillStyle = label.includes('телефону') || label.includes('пакет') ? '#FBBF24' : '#FFFFFF';
+          ctx.font = '700 17px Inter, sans-serif';
+          ctx.fillText(String(val), 340, yPos);
+          yPos += 38;
+        });
+
+        // Шарттар эскертүүсү
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.05)';
+        ctx.fillRect(64, 492, 952, 58);
+        ctx.fillStyle = '#CBD5E1';
+        ctx.font = '500 13px Inter, sans-serif';
+        ctx.fillText('Шарттар: 50% алдын ала төлөм, локацияда жетиштүү жарыктын болушу (жарык жабдуулары алынып барылбайт),', 80, 516);
+        ctx.fillText('бекитилген ТЗ боюнча 2 айлампа акысыз оңдоо (правка). «Электрондук кол тамга жөнүндө» КР Мыйзамына ылайык.', 80, 536);
+
+        // Кол коюу кутучасы (ак фондо даана көрүнүшү үчүн)
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(64, 574, 460, 126);
+        ctx.strokeStyle = '#F59E0B';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(64, 574, 460, 126);
+
+        // Кардардын чыныгы кол тамгасын чийүү
+        ctx.drawImage(sigCanvas, 74, 580, 440, 114);
+
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = '600 12px Inter, sans-serif';
+        ctx.fillText('Заказчынын электрондук кол тамгасы ↑', 64, 718);
+
+        // Мөөр (Stamp) оң жакта
+        ctx.save();
+        ctx.translate(780, 638);
+        ctx.rotate(-0.08);
+        ctx.strokeStyle = '#10B981';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(-145, -42, 290, 84);
+        ctx.fillStyle = '#10B981';
+        ctx.font = '900 16px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('QUBIX CREATIVE AGENCY', 0, -12);
+        ctx.font = '700 13px Inter, sans-serif';
+        ctx.fillText('ДОКУМЕНТ БЕКИТИЛДИ', 0, 10);
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillText(`ID: ${details.contractId}`, 0, 28);
+        ctx.restore();
+
+        const dataUrl = certCanvas.toDataURL('image/png');
+        certCanvas.toBlob((blob) => {
+          resolve({ dataUrl, blob });
+        }, 'image/png');
+      });
+    }
+
+    async function copyGeneratedCertificateImage() {
+      const statusEl = document.getElementById('cert-copy-status');
+      if (!lastGeneratedCertBlob) return;
+      try {
+        if (navigator.clipboard && window.ClipboardItem) {
+          await navigator.clipboard.write([
+            new ClipboardItem({ 'image/png': lastGeneratedCertBlob })
+          ]);
+          statusEl.textContent = currentLang === 'kg'
+            ? '✅ Сертификат сүрөтү буферге көчүрүлдү! Эми WhatsApp чатына кирип «Вставить» (Ctrl+V) басыңыз.'
+            : '✅ Фото сертификата скопировано в буфер! Вставьте его в чат WhatsApp (Ctrl+V / Вставить).';
+          statusEl.classList.remove('hidden');
+        } else {
+          throw new Error('ClipboardItem not supported');
+        }
+      } catch (err) {
+        statusEl.textContent = currentLang === 'kg'
+          ? 'ℹ️ Сүрөт түзмөгүңүзгө жүктөлдү! WhatsApp чатынан скрепка (📎) аркылуу тиркеп жөнөтүңүз.'
+          : 'ℹ️ Фото скачано на устройство! Прикрепите его в чате WhatsApp через скрепку (📎).';
+        statusEl.classList.remove('hidden');
+      }
+    }
+
+    // Quick Unlock Modal
+    document.getElementById('quick-unlock-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formattedPhone = formatKGPhone(document.getElementById('modal-phone').value);
+      const name = document.getElementById('modal-name').value.trim();
+      const errEl = document.getElementById('modal-error');
+
+      if (formattedPhone.replace(/\D/g, '').length < 12) {
+        errEl.textContent = currentLang === 'kg'
+          ? 'Сураныч, 9 орундуу телефон номериңизди толук жазыңыз (+996 XXX XX XX XX)'
+          : 'Пожалуйста, введите полный 9-значный номер телефона (+996 XXX XX XX XX)';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      errEl.classList.add('hidden');
+      unlockAllPricesGlobally(formattedPhone, name, true);
+      closeUnlockModal();
+    });
+
+    // 1-Басуу Арыз Формасы -> Түз WhatsApp (996507229419)
+    document.getElementById('qubix-order-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const service = document.getElementById('service-select').value;
+      const name = document.getElementById('client-name').value.trim();
+      const formattedPhone = formatKGPhone(document.getElementById('client-phone').value);
+      const niche = document.getElementById('client-niche').value.trim();
+      const comment = document.getElementById('client-comment').value.trim();
+      const feedback = document.getElementById('form-feedback');
+
+      if (formattedPhone.replace(/\D/g, '').length < 12) {
+        feedback.className = 'rounded-xl p-4 text-sm font-medium bg-rose-500/15 border border-rose-500/30 text-rose-300 block';
+        feedback.textContent = currentLang === 'kg'
+          ? 'Сураныч, телефон номериңизди толук жазыңыз (мисалы: +996 507 22 94 19).'
+          : 'Пожалуйста, введите полный номер телефона (например: +996 507 22 94 19).';
+        return;
+      }
+
+      document.getElementById('client-phone').value = formattedPhone;
+      unlockAllPricesGlobally(formattedPhone, name, true);
+
+      const nowStr = new Date().toLocaleString('ru-KG', { timeZone: 'Asia/Bishkek' });
+      const waMessage = [
+        'Саламатсызбы, QUBIX Creative Agency!',
+        `Кызмат: ${service}`,
+        `Аты: ${name || 'Көрсөтүлгөн жок'}`,
+        `Телефон: ${formattedPhone}`,
+        `Ниша: ${niche || 'Көрсөтүлгөн жок'}`,
+        comment ? `Комментарий: ${comment}` : '',
+        `Убактысы: ${nowStr}`
+      ].filter(Boolean).join('\n');
+
+      const waUrl = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(waMessage)}`;
+
+      feedback.className = 'rounded-xl p-4 text-sm bg-emerald-500/15 border border-emerald-500/35 text-emerald-200 block space-y-3';
+      feedback.innerHTML = currentLang === 'kg'
+        ? `<div><strong>Рахмат, ${name || 'досум'}!</strong> Бардык баалар ачылды. Эми арызыңызды төмөнкү баскыч аркылуу түз WhatsApp'ка жөнөтүңүз:</div>
+           <div class="flex flex-wrap gap-2 pt-1">
+             <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="sfx-click inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-extrabold text-xs transition-colors">📲 WhatsApp'ка (+996 507 229 419) жөнөтүү →</a>
+             <a href="#tariffs" class="sfx-click inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs transition-colors">Ачылган бааларды көрүү ↑</a>
+           </div>`
+        : `<div><strong>Спасибо, ${name || 'клиент'}!</strong> Все цены открыты. Нажмите кнопку ниже, чтобы отправить заявку в WhatsApp:</div>
+           <div class="flex flex-wrap gap-2 pt-1">
+             <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="sfx-click inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-extrabold text-xs transition-colors">📲 Отправить в WhatsApp (+996 507 229 419) →</a>
+             <a href="#tariffs" class="sfx-click inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs transition-colors">Посмотреть открытые цены ↑</a>
+           </div>`;
+      bindSoundEvents();
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // Электрондук Келишимге Кол Коюу Формасы -> PNG Сертификат + WhatsApp
+    document.getElementById('electronic-contract-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      const clientName = document.getElementById('contract-client-name').value.trim();
+      const formattedPhone = formatKGPhone(document.getElementById('contract-client-phone').value);
+      const service = document.getElementById('contract-service').value;
+      const inn = document.getElementById('contract-client-inn').value.trim();
+      const agreed = document.getElementById('legal-agree-checkbox').checked;
+      const errBox = document.getElementById('contract-error');
+
+      if (formattedPhone.replace(/\D/g, '').length < 12) {
+        errBox.textContent = currentLang === 'kg'
+          ? 'Телефон номериңизди толук жазыңыз (+996 XXX XX XX XX).'
+          : 'Введите полный номер телефона (+996 XXX XX XX XX).';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      if (!hasSignatureDrawn) {
+        errBox.textContent = currentLang === 'kg'
+          ? 'Сураныч, жогорудагы ак талаага электрондук кол тамгаңызды чийиңиз!'
+          : 'Пожалуйста, нарисуйте вашу электронную подпись в поле выше!';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      if (!agreed) {
+        errBox.textContent = currentLang === 'kg'
+          ? 'Офертанын шарттарына макулдук белгисин коюңуз.'
+          : 'Подтвердите согласие с условиями Публичной Оферты.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      errBox.classList.add('hidden');
+      document.getElementById('contract-client-phone').value = formattedPhone;
+      unlockAllPricesGlobally(formattedPhone, clientName, true);
+
+      const randomCode = Math.floor(1000 + Math.random() * 9000);
+      const contractId = `QBX-2026-${randomCode}`;
+      const nowStr = new Date().toLocaleString('ru-KG', { timeZone: 'Asia/Bishkek' });
+      const hash = computeVerificationHash(`${contractId}|${clientName}|${formattedPhone}|${service}|${nowStr}`);
+
+      const { dataUrl, blob } = await generateCertificatePNG({
+        contractId,
+        clientName,
+        phone: formattedPhone,
+        inn,
+        service,
+        timestamp: nowStr,
+        hash
+      });
+
+      lastGeneratedCertBlob = blob;
+
+      document.getElementById('cert-contract-id').textContent = `№ ${contractId}`;
+      document.getElementById('cert-timestamp').textContent = `${nowStr} (Бишкек)`;
+      document.getElementById('cert-generated-png').src = dataUrl;
+
+      const dlLink = document.getElementById('cert-download-png-link');
+      dlLink.href = dataUrl;
+      dlLink.download = `QUBIX_Dogovor_${contractId}.png`;
+
+      // Автоматтык жүктөө (PNG)
+      const autoDl = document.createElement('a');
+      autoDl.href = dataUrl;
+      autoDl.download = `QUBIX_Dogovor_${contractId}.png`;
+      document.body.appendChild(autoDl);
+      autoDl.click();
+      document.body.removeChild(autoDl);
+
+      // Буферге сүрөттү көчүрүү (Ctrl+V үчүн)
+      await copyGeneratedCertificateImage();
+
+      const contractWaText = [
+        '✍️ QUBIX CREATIVE AGENCY — ЭЛЕКТРОНДУК КЕЛИШИМ (АКЦЕПТ)',
+        `Келишим №: ${contractId}`,
+        `Текшерүү хеши: ${hash}`,
+        `Убактысы: ${nowStr} (Бишкек)`,
+        `Заказчы: ${clientName}`,
+        `Телефон: ${formattedPhone}`,
+        inn ? `ИНН / Паспорт: ${inn}` : '',
+        `Пакет: ${service}`,
+        'Шарттар: Публикалык офертага (50% алдын ала төлөм, локациядагы жарык шарты, 2 айлампа оңдоо) электрондук кол коюлду.',
+        '📎 [Кол тамга коюлган расмий сертификат-сүрөт тиркелди]'
+      ].filter(Boolean).join('\n');
+
+      const waContractUrl = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(contractWaText)}`;
+      document.getElementById('cert-whatsapp-link').href = waContractUrl;
+
+      const certBox = document.getElementById('signed-certificate-box');
+      certBox.classList.remove('hidden');
+      certBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      window.open(waContractUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // ==========================================
+    // 10. SPOTLIGHT & 3D TILT & INIT
+    // ==========================================
+    document.querySelectorAll('.glass-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    const hero3d = document.getElementById('hero-3d-card');
+    if (hero3d) {
+      hero3d.addEventListener('mousemove', e => {
+        const rect = hero3d.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        hero3d.style.transform = `rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-4px)`;
+      });
+      hero3d.addEventListener('mouseleave', () => {
+        hero3d.style.transform = 'rotateY(0deg) rotateX(0deg) translateY(0px)';
+      });
+    }
+
+    window.addEventListener('resize', resizeSignatureCanvas);
+
+    window.addEventListener('DOMContentLoaded', () => {
+      attachPhoneFormatter('client-phone');
+      attachPhoneFormatter('modal-phone');
+      attachPhoneFormatter('contract-client-phone');
+      resizeSignatureCanvas();
+      setLanguage('kg');
+      bindSoundEvents();
+
+      try {
+        if (localStorage.getItem('qubix_prices_unlocked') === 'true') {
+          const savedPhone = localStorage.getItem('qubix_user_phone') || '';
+          unlockAllPricesGlobally(savedPhone, '', false);
+        }
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
